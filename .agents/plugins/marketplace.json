@@ -1,0 +1,10 @@
+{
+  "name": "cinematic-animation-skills",
+  "interface": {"displayName": "Cinematic Animation Skills"},
+  "plugins": [{
+    "name": "cinematic-animation",
+    "source": {"source": "local", "path": "./plugins/cinematic-animation"},
+    "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+    "category": "Productivity"
+  }]
+}

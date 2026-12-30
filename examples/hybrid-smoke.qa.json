@@ -1,0 +1,16 @@
+{
+  "width": 320,
+  "height": 180,
+  "fps": 6,
+  "frames": 4,
+  "duration": 0.6666666666666666,
+  "codec": "h264",
+  "audio": false,
+  "bytes": 36184,
+  "preview": true,
+  "engines": [
+    "blender",
+    "three"
+  ],
+  "visual_review": "required"
+}

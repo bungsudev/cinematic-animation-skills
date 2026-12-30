@@ -1,0 +1,11 @@
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+dist/
+out/
+renders/
+*.blend1
+*.tmp

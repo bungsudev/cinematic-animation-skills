@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cinematic Animation"
+  short_description: "Turn a narrative into detailed 2D or 3D animation"
+  default_prompt: "Use $cinematic-animation to animate my narrative with consistent subjects, motion and detail."

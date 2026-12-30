@@ -1,0 +1,14 @@
+{
+  "name": "cinematic-animation-skills",
+  "owner": {
+    "name": "bungsudev"
+  },
+  "plugins": [
+    {
+      "name": "cinematic-animation",
+      "source": "./plugins/cinematic-animation",
+      "description": "Create 2D and 3D animation from text or media with consistent subjects, natural color, narration sync, SRT captions, motion checks and versioned source.",
+      "version": "0.5.0"
+    }
+  ]
+}

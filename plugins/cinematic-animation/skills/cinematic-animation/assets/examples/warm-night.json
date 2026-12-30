@@ -1,0 +1,19 @@
+{
+  "title":"Workshop at blue hour",
+  "width":384,"height":216,"fps":8,
+  "shots":[{
+    "id":"lamp","engine":"blender","duration":0.5,
+    "camera":{"from":[3,-6,2.4],"to":[2.75,-6,2.3],"target":[0,0,0.65],"lens":44},
+    "lighting":{
+      "world":[0.09,0.15,0.28],"worldStrength":0.5,"sunRotation":[42,12,143],
+      "sunColor":[0.48,0.7,1],"sunStrength":1.1,"sunAngle":3.5,"samples":48,
+      "shadowCenter":[0,0,0.6],"shadowExtent":6,"exposure":0.25,
+      "points":[{"position":[-1.8,-1.55,2.45],"color":[1,0.48,0.19],"power":360,"radius":0.18,"castShadow":true}]
+    },
+    "objects":[
+      {"id":"floor","shape":"plane","position":[0,0,0],"size":[18,18,1],"material":{"color":[0.26,0.28,0.31],"roughness":0.5,"metallic":0.04,"bump":0.007,"noiseScale":8,"variation":0.8}},
+      {"id":"painted","shape":"box","position":[-0.72,0,0.5],"moveTo":[-0.72,0,0.88],"size":[1.45,1.05,1],"material":{"color":[0.54,0.12,0.035],"roughness":0.43,"metallic":0.09,"bump":0.002,"noiseScale":34,"variation":0.58}},
+      {"id":"steel","shape":"cylinder","position":[1,0,0.62],"size":[0.87,0.87,1.24],"material":{"color":[0.38,0.43,0.5],"roughness":0.28,"metallic":0.86,"variation":0.32,"noiseScale":15}}
+    ]
+  }]
+}

@@ -1,0 +1,7 @@
+.git
+dist
+out
+renders
+**/node_modules
+**/__pycache__
+examples/rendered

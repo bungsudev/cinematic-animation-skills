@@ -1,0 +1,18 @@
+{
+  "name": "cinematic-animation-web-engine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"studio": "remotion studio src/index.jsx"},
+  "dependencies": {
+    "remotion": "4.0.340",
+    "@remotion/cli": "4.0.340",
+    "@remotion/renderer": "4.0.340",
+    "@remotion/bundler": "4.0.340",
+    "@remotion/three": "4.0.340",
+    "@react-three/fiber": "8.18.0",
+    "three": "0.174.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}

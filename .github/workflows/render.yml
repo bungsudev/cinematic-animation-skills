@@ -1,0 +1,42 @@
+name: Render a trusted repository scene
+on:
+  workflow_dispatch:
+    inputs:
+      scene:
+        description: 'Path to a committed scene JSON (relative to repository root)'
+        required: true
+        default: 'plugins/cinematic-animation/skills/cinematic-animation/assets/examples/harbor.json'
+      preview:
+        description: 'Lower resolution preview'
+        type: boolean
+        default: true
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t cinematic-animation:render .
+      - name: Render
+        env:
+          SCENE: ${{ inputs.scene }}
+          PREVIEW: ${{ inputs.preview }}
+        run: |
+          # Reject path traversal, absolute paths, symlinks and untracked files.
+          case "$SCENE" in /*|*..*|*.json/) exit 2;; *.json) ;; *) exit 2;; esac
+          test -f "$SCENE" && test ! -L "$SCENE"
+          git ls-files --error-unmatch -- "$SCENE"
+          mkdir -p renders
+          chmod 777 renders
+          args=()
+          if [ "$PREVIEW" = true ]; then args+=(--preview); fi
+          docker run --rm -v "$PWD:/repo:ro" -v "$PWD/renders:/work" cinematic-animation:render render "/repo/$SCENE" --out /work/final "${args[@]}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cinematic-animation
+          path: |
+            renders/final/video.mp4
+            renders/final/qa.json
+            renders/final/scene.json

@@ -1,0 +1,14 @@
+{
+  "narrative":"Jam meja berdetak. Ketika alarm berbunyi, burung di luar jendela terbang.",
+  "fps":24,"frames":72,"environment":true,
+  "assets":{"sheet":"guide.txt"},
+  "entities":{
+    "clock":{"identity":"Jam koral berkaki kuningan","initial":"diam","detail":"Goresan segitiga di angka empat","variants":{"base":"sheet"}},
+    "bird":{"identity":"Burung kecil dengan ujung ekor putih","initial":"bertengger","detail":"Kaki mencengkeram ranting sebelum terbang"}
+  },
+  "beats":[
+    {"id":"room","frames":24,"subjects":["clock","bird"],"cast":{"clock":"base"},"action":"Detik terakhir mendekat.","camera":"Dorong perlahan","framing":"wide","focus":"room","motion":"Tirai bergerak","evidence":"Jam dan burung satu ruang.","subtitles":[1]},
+    {"id":"ring","frames":24,"subjects":["clock"],"cast":{"clock":"base"},"action":"Pemukul mengenai bel.","camera":"Samping sejajar bel","framing":"insert","focus":"hammer","motion":"Pantulan jendela bergeser","changes":{"clock":["diam","berbunyi"]},"evidence":"Bel bergetar sesudah pukulan.","subtitles":[2]},
+    {"id":"flight","frames":24,"subjects":["bird"],"action":"Burung lepas dari ranting.","camera":"Ikuti ke kanan","framing":"medium","focus":"bird","motion":"Ranting melenting","changes":{"bird":["bertengger","terbang"]},"evidence":"Kaki lepas sebelum sayap membuka.","subtitles":[3]}
+  ]
+}

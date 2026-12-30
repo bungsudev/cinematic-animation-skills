@@ -1,0 +1,16 @@
+{
+  "width": 672,
+  "height": 448,
+  "fps": 12,
+  "frames": 6,
+  "duration": 0.5,
+  "codec": "h264",
+  "audio": false,
+  "bytes": 103798,
+  "preview": false,
+  "engines": [
+    "blender"
+  ],
+  "visual_review": "required",
+  "color_encoding": "Rec.709 matrix/primaries, sRGB transfer, limited range"
+}

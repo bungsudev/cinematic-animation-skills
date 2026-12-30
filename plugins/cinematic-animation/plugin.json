@@ -1,0 +1,45 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "cinematic-animation",
+  "version": "0.5.0",
+  "description": "Create 2D and 3D animation from text or media with consistent subjects, natural color, narration sync, SRT captions, motion checks and versioned source.",
+  "keywords": [
+    "animation",
+    "3d",
+    "blender",
+    "remotion",
+    "video",
+    "threejs",
+    "color-grading",
+    "realistic-rendering",
+    "2d",
+    "narrative",
+    "continuity",
+    "subtitles",
+    "camera",
+    "asset-management",
+    "loop"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Cinematic Animation",
+        "shortDescription": "Turn a narrative into detailed 2D or 3D animation",
+        "longDescription": "Choose animation style from each brief. Direct camera and supporting action, lock reference assets, align audio and captions, render, inspect motion and package local revisions. Optional Drive handoff depends on connected tools.",
+        "category": "Productivity",
+        "defaultPrompt": [
+          "Buatkan animasi dari narasi saya. Jaga ciri tokoh, detail objek dan kesinambungan gerak di setiap adegan.",
+          "Build a 3D scene and improve its lighting, surfaces, motion and camera.",
+          "Periksa variasi adegan, konsistensi karakter dan kesesuaian waktu dengan narasi serta subtitle saya.",
+          "Refine my animation with natural colors, balanced lighting and material-specific textures."
+        ]
+      }
+    }
+  },
+  "author": {
+    "name": "bungsudev",
+    "url": "https://github.com/bungsudev"
+  },
+  "repository": "https://github.com/bungsudev/cinematic-animation-skills",
+  "homepage": "https://github.com/bungsudev/cinematic-animation-skills"
+}

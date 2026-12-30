@@ -1,0 +1,1832 @@
+{
+  "title": "Kios kopi setelah hujan",
+  "width": 1080,
+  "height": 1920,
+  "fps": 24,
+  "shots": [
+    {
+      "id": "push_in",
+      "engine": "blender",
+      "duration": 3,
+      "camera": {
+        "from": [
+          3.0,
+          -5.9,
+          2.08
+        ],
+        "to": [
+          1.2,
+          -4.6,
+          1.78
+        ],
+        "target": [
+          0,
+          -0.15,
+          1.4
+        ],
+        "targetEnd": [
+          0,
+          -0.35,
+          1.32
+        ],
+        "lens": 38
+      },
+      "objects": [
+        {
+          "id": "wet_alley",
+          "shape": "plane",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "size": [
+            35,
+            35,
+            0.1
+          ],
+          "material": {
+            "color": [
+              0.065,
+              0.075,
+              0.078
+            ],
+            "roughness": 0.25,
+            "metallic": 0,
+            "bump": 0.035,
+            "noiseScale": 32,
+            "emission": 0
+          }
+        },
+        {
+          "id": "raised_tile_platform",
+          "shape": "box",
+          "position": [
+            0,
+            0,
+            0.08
+          ],
+          "size": [
+            3.5,
+            2.5,
+            0.15
+          ],
+          "material": {
+            "color": [
+              0.3,
+              0.23,
+              0.16
+            ],
+            "roughness": 0.8,
+            "metallic": 0,
+            "bump": 0.022,
+            "noiseScale": 22,
+            "emission": 0
+          }
+        },
+        {
+          "id": "back_wall",
+          "shape": "box",
+          "position": [
+            0,
+            0.78,
+            1.37
+          ],
+          "size": [
+            2.8,
+            0.16,
+            2.44
+          ],
+          "material": {
+            "color": [
+              0.3,
+              0.23,
+              0.16
+            ],
+            "roughness": 0.8,
+            "metallic": 0,
+            "bump": 0.022,
+            "noiseScale": 22,
+            "emission": 0
+          }
+        },
+        {
+          "id": "left_wall",
+          "shape": "box",
+          "position": [
+            -1.36,
+            0,
+            1.37
+          ],
+          "size": [
+            0.16,
+            1.7,
+            2.44
+          ],
+          "material": {
+            "color": [
+              0.7,
+              0.36,
+              0.1
+            ],
+            "roughness": 0.61,
+            "metallic": 0,
+            "bump": 0.007,
+            "noiseScale": 12,
+            "emission": 0
+          }
+        },
+        {
+          "id": "right_wall",
+          "shape": "box",
+          "position": [
+            1.36,
+            0,
+            1.37
+          ],
+          "size": [
+            0.16,
+            1.7,
+            2.44
+          ],
+          "material": {
+            "color": [
+              0.3,
+              0.23,
+              0.16
+            ],
+            "roughness": 0.8,
+            "metallic": 0,
+            "bump": 0.022,
+            "noiseScale": 22,
+            "emission": 0
+          }
+        },
+        {
+          "id": "front_base",
+          "shape": "box",
+          "position": [
+            0,
+            -0.76,
+            0.59
+          ],
+          "size": [
+            2.76,
+            0.16,
+            0.9
+          ],
+          "material": {
+            "color": [
+              0.23,
+              0.105,
+              0.041
+            ],
+            "roughness": 0.54,
+            "metallic": 0,
+            "bump": 0.008,
+            "noiseScale": 18,
+            "emission": 0
+          }
+        },
+        {
+          "id": "counter",
+          "shape": "box",
+          "position": [
+            0,
+            -0.76,
+            1.07
+          ],
+          "size": [
+            3.02,
+            0.5,
+            0.12
+          ],
+          "material": {
+            "color": [
+              0.82,
+              0.69,
+              0.47
+            ],
+            "roughness": 0.39,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 12,
+            "emission": 0
+          }
+        },
+        {
+          "id": "wood_slat_0",
+          "shape": "box",
+          "position": [
+            -1.26,
+            -0.85,
+            0.62
+          ],
+          "size": [
+            0.2,
+            0.05,
+            0.79
+          ],
+          "material": {
+            "color": [
+              0.23,
+              0.105,
+              0.041
+            ],
+            "roughness": 0.54,
+            "metallic": 0,
+            "bump": 0.008,
+            "noiseScale": 18,
+            "emission": 0
+          }
+        },
+        {
+          "id": "wood_slat_1",
+          "shape": "box",
+          "position": [
+            -1.03,
+            -0.85,
+            0.62
+          ],
+          "size": [
+            0.2,
+            0.05,
+            0.79
+          ],
+          "material": {
+            "color": [
+              0.23,
+              0.105,
+              0.041
+            ],
+            "roughness": 0.54,
+            "metallic": 0,
+            "bump": 0.008,
+            "noiseScale": 18,
+            "emission": 0
+          }
+        },
+        {
+          "id": "wood_slat_2",
+          "shape": "box",
+          "position": [
+            -0.8,
+            -0.85,
+            0.62
+          ],
+          "size": [
+            0.2,
+            0.05,
+            0.79
+          ],
+          "material": {
+            "color": [
+              0.23,
+              0.105,
+              0.041
+            ],
+            "roughness": 0.54,
+            "metallic": 0,
+            "bump": 0.008,
+            "noiseScale": 18,
+            "emission": 0
+          }
+        },
+        {
+          "id": "wood_slat_3",
+          "shape": "box",
+          "position": [
+            -0.57,
+            -0.85,
+            0.62
+          ],
+          "size": [
+            0.2,
+            0.05,
+            0.79
+          ],
+          "material": {
+            "color": [
+              0.23,
+              0.105,
+              0.041
+            ],
+            "roughness": 0.54,
+            "metallic": 0,
+            "bump": 0.008,
+            "noiseScale": 18,
+            "emission": 0
+          }
+        },
+        {
+          "id": "wood_slat_4",
+          "shape": "box",
+          "position": [
+            -0.33999999999999997,
+            -0.85,
+            0.62
+          ],
+          "size": [
+            0.2,
+            0.05,
+            0.79
+          ],
+          "material": {
+            "color": [
+              0.23,
+              0.105,
+              0.041
+            ],
+            "roughness": 0.54,
+            "metallic": 0,
+            "bump": 0.008,
+            "noiseScale": 18,
+            "emission": 0
+          }
+        },
+        {
+          "id": "wood_slat_5",
+          "shape": "box",
+          "position": [
+            -0.10999999999999988,
+            -0.85,
+            0.62
+          ],
+          "size": [
+            0.2,
+            0.05,
+            0.79
+          ],
+          "material": {
+            "color": [
+              0.23,
+              0.105,
+              0.041
+            ],
+            "roughness": 0.54,
+            "metallic": 0,
+            "bump": 0.008,
+            "noiseScale": 18,
+            "emission": 0
+          }
+        },
+        {
+          "id": "wood_slat_6",
+          "shape": "box",
+          "position": [
+            0.1200000000000001,
+            -0.85,
+            0.62
+          ],
+          "size": [
+            0.2,
+            0.05,
+            0.79
+          ],
+          "material": {
+            "color": [
+              0.23,
+              0.105,
+              0.041
+            ],
+            "roughness": 0.54,
+            "metallic": 0,
+            "bump": 0.008,
+            "noiseScale": 18,
+            "emission": 0
+          }
+        },
+        {
+          "id": "wood_slat_7",
+          "shape": "box",
+          "position": [
+            0.3500000000000001,
+            -0.85,
+            0.62
+          ],
+          "size": [
+            0.2,
+            0.05,
+            0.79
+          ],
+          "material": {
+            "color": [
+              0.23,
+              0.105,
+              0.041
+            ],
+            "roughness": 0.54,
+            "metallic": 0,
+            "bump": 0.008,
+            "noiseScale": 18,
+            "emission": 0
+          }
+        },
+        {
+          "id": "wood_slat_8",
+          "shape": "box",
+          "position": [
+            0.5800000000000001,
+            -0.85,
+            0.62
+          ],
+          "size": [
+            0.2,
+            0.05,
+            0.79
+          ],
+          "material": {
+            "color": [
+              0.23,
+              0.105,
+              0.041
+            ],
+            "roughness": 0.54,
+            "metallic": 0,
+            "bump": 0.008,
+            "noiseScale": 18,
+            "emission": 0
+          }
+        },
+        {
+          "id": "wood_slat_9",
+          "shape": "box",
+          "position": [
+            0.8100000000000003,
+            -0.85,
+            0.62
+          ],
+          "size": [
+            0.2,
+            0.05,
+            0.79
+          ],
+          "material": {
+            "color": [
+              0.23,
+              0.105,
+              0.041
+            ],
+            "roughness": 0.54,
+            "metallic": 0,
+            "bump": 0.008,
+            "noiseScale": 18,
+            "emission": 0
+          }
+        },
+        {
+          "id": "wood_slat_10",
+          "shape": "box",
+          "position": [
+            1.0400000000000003,
+            -0.85,
+            0.62
+          ],
+          "size": [
+            0.2,
+            0.05,
+            0.79
+          ],
+          "material": {
+            "color": [
+              0.23,
+              0.105,
+              0.041
+            ],
+            "roughness": 0.54,
+            "metallic": 0,
+            "bump": 0.008,
+            "noiseScale": 18,
+            "emission": 0
+          }
+        },
+        {
+          "id": "wood_slat_11",
+          "shape": "box",
+          "position": [
+            1.2700000000000002,
+            -0.85,
+            0.62
+          ],
+          "size": [
+            0.2,
+            0.05,
+            0.79
+          ],
+          "material": {
+            "color": [
+              0.23,
+              0.105,
+              0.041
+            ],
+            "roughness": 0.54,
+            "metallic": 0,
+            "bump": 0.008,
+            "noiseScale": 18,
+            "emission": 0
+          }
+        },
+        {
+          "id": "upright_-1",
+          "shape": "box",
+          "position": [
+            -1.28,
+            -0.78,
+            1.83
+          ],
+          "size": [
+            0.12,
+            0.13,
+            1.42
+          ],
+          "material": {
+            "color": [
+              0.055,
+              0.06,
+              0.052
+            ],
+            "roughness": 0.39,
+            "metallic": 0.15,
+            "bump": 0.002,
+            "noiseScale": 12,
+            "emission": 0
+          }
+        },
+        {
+          "id": "upright_1",
+          "shape": "box",
+          "position": [
+            1.28,
+            -0.78,
+            1.83
+          ],
+          "size": [
+            0.12,
+            0.13,
+            1.42
+          ],
+          "material": {
+            "color": [
+              0.055,
+              0.06,
+              0.052
+            ],
+            "roughness": 0.39,
+            "metallic": 0.15,
+            "bump": 0.002,
+            "noiseScale": 12,
+            "emission": 0
+          }
+        },
+        {
+          "id": "roof",
+          "shape": "box",
+          "position": [
+            0,
+            0,
+            2.64
+          ],
+          "size": [
+            3.15,
+            2.14,
+            0.17
+          ],
+          "material": {
+            "color": [
+              0.23,
+              0.28,
+              0.25
+            ],
+            "roughness": 0.31,
+            "metallic": 0.82,
+            "bump": 0.002,
+            "noiseScale": 12,
+            "emission": 0
+          },
+          "rotation": [
+            6,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "awning",
+          "shape": "box",
+          "position": [
+            0,
+            -1.22,
+            2.47
+          ],
+          "size": [
+            3.15,
+            1.0,
+            0.11
+          ],
+          "material": {
+            "color": [
+              0.7,
+              0.36,
+              0.1
+            ],
+            "roughness": 0.61,
+            "metallic": 0,
+            "bump": 0.007,
+            "noiseScale": 12,
+            "emission": 0
+          },
+          "rotation": [
+            11,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "awning_seam_0",
+          "shape": "box",
+          "position": [
+            -1.35,
+            -1.22,
+            2.53
+          ],
+          "size": [
+            0.045,
+            1.0,
+            0.025
+          ],
+          "material": {
+            "color": [
+              0.23,
+              0.28,
+              0.25
+            ],
+            "roughness": 0.31,
+            "metallic": 0.82,
+            "bump": 0.002,
+            "noiseScale": 12,
+            "emission": 0
+          },
+          "rotation": [
+            11,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "awning_seam_1",
+          "shape": "box",
+          "position": [
+            -0.9000000000000001,
+            -1.22,
+            2.53
+          ],
+          "size": [
+            0.045,
+            1.0,
+            0.025
+          ],
+          "material": {
+            "color": [
+              0.23,
+              0.28,
+              0.25
+            ],
+            "roughness": 0.31,
+            "metallic": 0.82,
+            "bump": 0.002,
+            "noiseScale": 12,
+            "emission": 0
+          },
+          "rotation": [
+            11,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "awning_seam_2",
+          "shape": "box",
+          "position": [
+            -0.45000000000000007,
+            -1.22,
+            2.53
+          ],
+          "size": [
+            0.045,
+            1.0,
+            0.025
+          ],
+          "material": {
+            "color": [
+              0.23,
+              0.28,
+              0.25
+            ],
+            "roughness": 0.31,
+            "metallic": 0.82,
+            "bump": 0.002,
+            "noiseScale": 12,
+            "emission": 0
+          },
+          "rotation": [
+            11,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "awning_seam_3",
+          "shape": "box",
+          "position": [
+            0.0,
+            -1.22,
+            2.53
+          ],
+          "size": [
+            0.045,
+            1.0,
+            0.025
+          ],
+          "material": {
+            "color": [
+              0.23,
+              0.28,
+              0.25
+            ],
+            "roughness": 0.31,
+            "metallic": 0.82,
+            "bump": 0.002,
+            "noiseScale": 12,
+            "emission": 0
+          },
+          "rotation": [
+            11,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "awning_seam_4",
+          "shape": "box",
+          "position": [
+            0.44999999999999996,
+            -1.22,
+            2.53
+          ],
+          "size": [
+            0.045,
+            1.0,
+            0.025
+          ],
+          "material": {
+            "color": [
+              0.23,
+              0.28,
+              0.25
+            ],
+            "roughness": 0.31,
+            "metallic": 0.82,
+            "bump": 0.002,
+            "noiseScale": 12,
+            "emission": 0
+          },
+          "rotation": [
+            11,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "awning_seam_5",
+          "shape": "box",
+          "position": [
+            0.8999999999999999,
+            -1.22,
+            2.53
+          ],
+          "size": [
+            0.045,
+            1.0,
+            0.025
+          ],
+          "material": {
+            "color": [
+              0.23,
+              0.28,
+              0.25
+            ],
+            "roughness": 0.31,
+            "metallic": 0.82,
+            "bump": 0.002,
+            "noiseScale": 12,
+            "emission": 0
+          },
+          "rotation": [
+            11,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "awning_seam_6",
+          "shape": "box",
+          "position": [
+            1.35,
+            -1.22,
+            2.53
+          ],
+          "size": [
+            0.045,
+            1.0,
+            0.025
+          ],
+          "material": {
+            "color": [
+              0.23,
+              0.28,
+              0.25
+            ],
+            "roughness": 0.31,
+            "metallic": 0.82,
+            "bump": 0.002,
+            "noiseScale": 12,
+            "emission": 0
+          },
+          "rotation": [
+            11,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "header",
+          "shape": "box",
+          "position": [
+            0,
+            -0.82,
+            2.31
+          ],
+          "size": [
+            2.72,
+            0.17,
+            0.28
+          ],
+          "material": {
+            "color": [
+              0.055,
+              0.06,
+              0.052
+            ],
+            "roughness": 0.39,
+            "metallic": 0.15,
+            "bump": 0.002,
+            "noiseScale": 12,
+            "emission": 0
+          }
+        },
+        {
+          "id": "sign_panel",
+          "shape": "box",
+          "position": [
+            0,
+            -0.92,
+            2.31
+          ],
+          "size": [
+            1.35,
+            0.035,
+            0.17
+          ],
+          "material": {
+            "color": [
+              0.7,
+              0.36,
+              0.1
+            ],
+            "roughness": 0.61,
+            "metallic": 0,
+            "bump": 0.007,
+            "noiseScale": 12,
+            "emission": 0
+          }
+        },
+        {
+          "id": "coffee_machine",
+          "shape": "box",
+          "position": [
+            0.53,
+            0.28,
+            1.3
+          ],
+          "size": [
+            0.69,
+            0.5,
+            0.48
+          ],
+          "material": {
+            "color": [
+              0.23,
+              0.28,
+              0.25
+            ],
+            "roughness": 0.31,
+            "metallic": 0.82,
+            "bump": 0.002,
+            "noiseScale": 12,
+            "emission": 0
+          }
+        },
+        {
+          "id": "machine_top",
+          "shape": "box",
+          "position": [
+            0.53,
+            0.28,
+            1.56
+          ],
+          "size": [
+            0.73,
+            0.53,
+            0.04
+          ],
+          "material": {
+            "color": [
+              0.055,
+              0.06,
+              0.052
+            ],
+            "roughness": 0.39,
+            "metallic": 0.15,
+            "bump": 0.002,
+            "noiseScale": 12,
+            "emission": 0
+          }
+        },
+        {
+          "id": "knob_0",
+          "shape": "cylinder",
+          "position": [
+            0.35,
+            0.008,
+            1.45
+          ],
+          "size": [
+            0.075,
+            0.075,
+            0.05
+          ],
+          "material": {
+            "color": [
+              0.055,
+              0.06,
+              0.052
+            ],
+            "roughness": 0.39,
+            "metallic": 0.15,
+            "bump": 0.002,
+            "noiseScale": 12,
+            "emission": 0
+          },
+          "rotation": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "knob_1",
+          "shape": "cylinder",
+          "position": [
+            0.53,
+            0.008,
+            1.45
+          ],
+          "size": [
+            0.075,
+            0.075,
+            0.05
+          ],
+          "material": {
+            "color": [
+              0.055,
+              0.06,
+              0.052
+            ],
+            "roughness": 0.39,
+            "metallic": 0.15,
+            "bump": 0.002,
+            "noiseScale": 12,
+            "emission": 0
+          },
+          "rotation": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "knob_2",
+          "shape": "cylinder",
+          "position": [
+            0.71,
+            0.008,
+            1.45
+          ],
+          "size": [
+            0.075,
+            0.075,
+            0.05
+          ],
+          "material": {
+            "color": [
+              0.055,
+              0.06,
+              0.052
+            ],
+            "roughness": 0.39,
+            "metallic": 0.15,
+            "bump": 0.002,
+            "noiseScale": 12,
+            "emission": 0
+          },
+          "rotation": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "shelf",
+          "shape": "box",
+          "position": [
+            -0.61,
+            0.63,
+            1.58
+          ],
+          "size": [
+            1.26,
+            0.35,
+            0.1
+          ],
+          "material": {
+            "color": [
+              0.23,
+              0.105,
+              0.041
+            ],
+            "roughness": 0.54,
+            "metallic": 0,
+            "bump": 0.008,
+            "noiseScale": 18,
+            "emission": 0
+          }
+        },
+        {
+          "id": "cup_shelf_0",
+          "shape": "cylinder",
+          "position": [
+            -1.06,
+            0.6,
+            1.72
+          ],
+          "size": [
+            0.13,
+            0.13,
+            0.19
+          ],
+          "material": {
+            "color": [
+              0.63,
+              0.48,
+              0.34
+            ],
+            "roughness": 0.6,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 12,
+            "emission": 0
+          }
+        },
+        {
+          "id": "cup_lid_0",
+          "shape": "cylinder",
+          "position": [
+            -1.06,
+            0.6,
+            1.83
+          ],
+          "size": [
+            0.15,
+            0.15,
+            0.04
+          ],
+          "material": {
+            "color": [
+              0.82,
+              0.69,
+              0.47
+            ],
+            "roughness": 0.39,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 12,
+            "emission": 0
+          }
+        },
+        {
+          "id": "cup_shelf_1",
+          "shape": "cylinder",
+          "position": [
+            -0.8500000000000001,
+            0.6,
+            1.72
+          ],
+          "size": [
+            0.13,
+            0.13,
+            0.19
+          ],
+          "material": {
+            "color": [
+              0.63,
+              0.48,
+              0.34
+            ],
+            "roughness": 0.6,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 12,
+            "emission": 0
+          }
+        },
+        {
+          "id": "cup_lid_1",
+          "shape": "cylinder",
+          "position": [
+            -0.8500000000000001,
+            0.6,
+            1.83
+          ],
+          "size": [
+            0.15,
+            0.15,
+            0.04
+          ],
+          "material": {
+            "color": [
+              0.82,
+              0.69,
+              0.47
+            ],
+            "roughness": 0.39,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 12,
+            "emission": 0
+          }
+        },
+        {
+          "id": "cup_shelf_2",
+          "shape": "cylinder",
+          "position": [
+            -0.6400000000000001,
+            0.6,
+            1.72
+          ],
+          "size": [
+            0.13,
+            0.13,
+            0.19
+          ],
+          "material": {
+            "color": [
+              0.63,
+              0.48,
+              0.34
+            ],
+            "roughness": 0.6,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 12,
+            "emission": 0
+          }
+        },
+        {
+          "id": "cup_lid_2",
+          "shape": "cylinder",
+          "position": [
+            -0.6400000000000001,
+            0.6,
+            1.83
+          ],
+          "size": [
+            0.15,
+            0.15,
+            0.04
+          ],
+          "material": {
+            "color": [
+              0.82,
+              0.69,
+              0.47
+            ],
+            "roughness": 0.39,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 12,
+            "emission": 0
+          }
+        },
+        {
+          "id": "cup_shelf_3",
+          "shape": "cylinder",
+          "position": [
+            -0.43000000000000005,
+            0.6,
+            1.72
+          ],
+          "size": [
+            0.13,
+            0.13,
+            0.19
+          ],
+          "material": {
+            "color": [
+              0.63,
+              0.48,
+              0.34
+            ],
+            "roughness": 0.6,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 12,
+            "emission": 0
+          }
+        },
+        {
+          "id": "cup_lid_3",
+          "shape": "cylinder",
+          "position": [
+            -0.43000000000000005,
+            0.6,
+            1.83
+          ],
+          "size": [
+            0.15,
+            0.15,
+            0.04
+          ],
+          "material": {
+            "color": [
+              0.82,
+              0.69,
+              0.47
+            ],
+            "roughness": 0.39,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 12,
+            "emission": 0
+          }
+        },
+        {
+          "id": "cup_shelf_4",
+          "shape": "cylinder",
+          "position": [
+            -0.22000000000000008,
+            0.6,
+            1.72
+          ],
+          "size": [
+            0.13,
+            0.13,
+            0.19
+          ],
+          "material": {
+            "color": [
+              0.63,
+              0.48,
+              0.34
+            ],
+            "roughness": 0.6,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 12,
+            "emission": 0
+          }
+        },
+        {
+          "id": "cup_lid_4",
+          "shape": "cylinder",
+          "position": [
+            -0.22000000000000008,
+            0.6,
+            1.83
+          ],
+          "size": [
+            0.15,
+            0.15,
+            0.04
+          ],
+          "material": {
+            "color": [
+              0.82,
+              0.69,
+              0.47
+            ],
+            "roughness": 0.39,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 12,
+            "emission": 0
+          }
+        },
+        {
+          "id": "coffee_cup",
+          "shape": "cylinder",
+          "position": [
+            -0.35,
+            -0.82,
+            1.2
+          ],
+          "size": [
+            0.15,
+            0.15,
+            0.22
+          ],
+          "material": {
+            "color": [
+              0.82,
+              0.69,
+              0.47
+            ],
+            "roughness": 0.39,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 12,
+            "emission": 0
+          }
+        },
+        {
+          "id": "coffee_cup_lid",
+          "shape": "cylinder",
+          "position": [
+            -0.35,
+            -0.82,
+            1.33
+          ],
+          "size": [
+            0.17,
+            0.17,
+            0.035
+          ],
+          "material": {
+            "color": [
+              0.055,
+              0.06,
+              0.052
+            ],
+            "roughness": 0.39,
+            "metallic": 0.15,
+            "bump": 0.002,
+            "noiseScale": 12,
+            "emission": 0
+          }
+        },
+        {
+          "id": "lamp_cord",
+          "shape": "cylinder",
+          "position": [
+            0,
+            -0.2,
+            2.32
+          ],
+          "size": [
+            0.025,
+            0.025,
+            0.36
+          ],
+          "material": {
+            "color": [
+              0.055,
+              0.06,
+              0.052
+            ],
+            "roughness": 0.39,
+            "metallic": 0.15,
+            "bump": 0.002,
+            "noiseScale": 12,
+            "emission": 0
+          }
+        },
+        {
+          "id": "lamp_shade",
+          "shape": "cone",
+          "position": [
+            0,
+            -0.2,
+            2.1
+          ],
+          "size": [
+            0.42,
+            0.42,
+            0.2
+          ],
+          "material": {
+            "color": [
+              0.7,
+              0.36,
+              0.1
+            ],
+            "roughness": 0.61,
+            "metallic": 0,
+            "bump": 0.007,
+            "noiseScale": 12,
+            "emission": 0
+          }
+        },
+        {
+          "id": "lamp_emitter",
+          "shape": "sphere",
+          "position": [
+            0,
+            -0.2,
+            1.99
+          ],
+          "size": [
+            0.18,
+            0.18,
+            0.15
+          ],
+          "material": {
+            "color": [
+              1,
+              0.55,
+              0.12
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 12,
+            "emission": 4
+          }
+        },
+        {
+          "id": "stool_seat",
+          "shape": "cylinder",
+          "position": [
+            0.9,
+            -1.58,
+            0.55
+          ],
+          "size": [
+            0.39,
+            0.39,
+            0.09
+          ],
+          "material": {
+            "color": [
+              0.23,
+              0.105,
+              0.041
+            ],
+            "roughness": 0.54,
+            "metallic": 0,
+            "bump": 0.008,
+            "noiseScale": 18,
+            "emission": 0
+          }
+        },
+        {
+          "id": "stool_leg_0",
+          "shape": "box",
+          "position": [
+            0.77,
+            -1.71,
+            0.25
+          ],
+          "size": [
+            0.05,
+            0.05,
+            0.5
+          ],
+          "material": {
+            "color": [
+              0.055,
+              0.06,
+              0.052
+            ],
+            "roughness": 0.39,
+            "metallic": 0.15,
+            "bump": 0.002,
+            "noiseScale": 12,
+            "emission": 0
+          }
+        },
+        {
+          "id": "stool_leg_1",
+          "shape": "box",
+          "position": [
+            1.03,
+            -1.71,
+            0.25
+          ],
+          "size": [
+            0.05,
+            0.05,
+            0.5
+          ],
+          "material": {
+            "color": [
+              0.055,
+              0.06,
+              0.052
+            ],
+            "roughness": 0.39,
+            "metallic": 0.15,
+            "bump": 0.002,
+            "noiseScale": 12,
+            "emission": 0
+          }
+        },
+        {
+          "id": "stool_leg_2",
+          "shape": "box",
+          "position": [
+            0.77,
+            -1.4500000000000002,
+            0.25
+          ],
+          "size": [
+            0.05,
+            0.05,
+            0.5
+          ],
+          "material": {
+            "color": [
+              0.055,
+              0.06,
+              0.052
+            ],
+            "roughness": 0.39,
+            "metallic": 0.15,
+            "bump": 0.002,
+            "noiseScale": 12,
+            "emission": 0
+          }
+        },
+        {
+          "id": "stool_leg_3",
+          "shape": "box",
+          "position": [
+            1.03,
+            -1.4500000000000002,
+            0.25
+          ],
+          "size": [
+            0.05,
+            0.05,
+            0.5
+          ],
+          "material": {
+            "color": [
+              0.055,
+              0.06,
+              0.052
+            ],
+            "roughness": 0.39,
+            "metallic": 0.15,
+            "bump": 0.002,
+            "noiseScale": 12,
+            "emission": 0
+          }
+        },
+        {
+          "id": "puddle_foreground",
+          "shape": "sphere",
+          "position": [
+            -0.82,
+            -2.5,
+            0.006
+          ],
+          "size": [
+            1.65,
+            0.7,
+            0.014
+          ],
+          "material": {
+            "color": [
+              0.04,
+              0.065,
+              0.07
+            ],
+            "roughness": 0.025,
+            "metallic": 0,
+            "bump": 0.003,
+            "noiseScale": 10,
+            "emission": 0
+          }
+        },
+        {
+          "id": "puddle_side",
+          "shape": "sphere",
+          "position": [
+            1.66,
+            -1.7,
+            0.006
+          ],
+          "size": [
+            0.46,
+            1.22,
+            0.014
+          ],
+          "material": {
+            "color": [
+              0.04,
+              0.065,
+              0.07
+            ],
+            "roughness": 0.025,
+            "metallic": 0,
+            "bump": 0.003,
+            "noiseScale": 10,
+            "emission": 0
+          }
+        },
+        {
+          "id": "neighbor_wall_0",
+          "shape": "box",
+          "position": [
+            -4.0,
+            1.88,
+            1.7
+          ],
+          "size": [
+            3.2,
+            2,
+            3.4
+          ],
+          "material": {
+            "color": [
+              0.16,
+              0.18,
+              0.18
+            ],
+            "roughness": 0.83,
+            "metallic": 0,
+            "bump": 0.02,
+            "noiseScale": 19,
+            "emission": 0
+          }
+        },
+        {
+          "id": "neighbor_wall_1",
+          "shape": "box",
+          "position": [
+            4.0,
+            1.88,
+            1.7
+          ],
+          "size": [
+            3.2,
+            2,
+            3.4
+          ],
+          "material": {
+            "color": [
+              0.16,
+              0.18,
+              0.18
+            ],
+            "roughness": 0.83,
+            "metallic": 0,
+            "bump": 0.02,
+            "noiseScale": 19,
+            "emission": 0
+          }
+        },
+        {
+          "id": "rear_building",
+          "shape": "box",
+          "position": [
+            0,
+            4,
+            2.35
+          ],
+          "size": [
+            12,
+            2.5,
+            4.7
+          ],
+          "material": {
+            "color": [
+              0.12,
+              0.15,
+              0.17
+            ],
+            "roughness": 0.83,
+            "metallic": 0,
+            "bump": 0.02,
+            "noiseScale": 12,
+            "emission": 0
+          }
+        },
+        {
+          "id": "gutter_drip",
+          "shape": "sphere",
+          "position": [
+            -1.08,
+            -1.71,
+            2.32
+          ],
+          "size": [
+            0.025,
+            0.025,
+            0.045
+          ],
+          "material": {
+            "color": [
+              0.04,
+              0.065,
+              0.07
+            ],
+            "roughness": 0.025,
+            "metallic": 0,
+            "bump": 0.003,
+            "noiseScale": 10,
+            "emission": 0
+          },
+          "moveTo": [
+            -1.08,
+            -1.71,
+            0.03
+          ]
+        }
+      ],
+      "lighting": {
+        "world": [
+          0.12,
+          0.21,
+          0.29
+        ],
+        "worldStrength": 0.48,
+        "sunRotation": [
+          48,
+          -28,
+          -42
+        ],
+        "sunColor": [
+          0.49,
+          0.65,
+          0.87
+        ],
+        "sunStrength": 0.42,
+        "points": [
+          {
+            "position": [
+              0,
+              -0.18,
+              1.93
+            ],
+            "color": [
+              1,
+              0.63,
+              0.27
+            ],
+            "power": 170,
+            "radius": 0.29
+          },
+          {
+            "position": [
+              -0.9,
+              -0.8,
+              1.6
+            ],
+            "color": [
+              1,
+              0.54,
+              0.18
+            ],
+            "power": 42,
+            "radius": 0.35
+          },
+          {
+            "position": [
+              2.3,
+              -2,
+              3.7
+            ],
+            "color": [
+              0.26,
+              0.52,
+              0.77
+            ],
+            "power": 70,
+            "radius": 1.2
+          }
+        ],
+        "fog": 0.003,
+        "bloom": true
+      }
+    }
+  ]
+}

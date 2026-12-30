@@ -1,0 +1,15 @@
+{
+ "narrative":"Pagi di kolam. Setetes embun membesar di ujung daun, jatuh ke air, lalu riaknya mengayun bunga teratai.",
+ "fps":24,"frames":144,
+ "entities":{
+   "leaf":{"identity":"Daun panjang dari kiri atas","initial":"diam","detail":"Ujung melengkung menahan air lalu terangkat."},
+   "dew":{"identity":"Embun bening dengan kilau fajar","initial":"kecil","detail":"Menempel di ujung daun sebelum terpisah."},
+   "pond":{"identity":"Kolam hijau dengan pantulan matahari","initial":"tenang","detail":"Riak elips menyebar dari titik jatuh."},
+   "lotus":{"identity":"Teratai merah muda di kanan","initial":"diam","detail":"Bunga ikut mengayun setelah riak tiba."}
+ },
+ "beats":[
+   {"id":"grow","frames":48,"subjects":["leaf","dew","pond","lotus"],"action":"Embun membesar dan menarik ujung daun turun.","camera":"Bidikan tetap","changes":{"leaf":["diam","melengkung"],"dew":["kecil","menggantung"]},"evidence":"Tetes dan ujung daun bertemu."},
+   {"id":"fall","frames":16,"subjects":["leaf","dew","pond"],"action":"Tetes air lepas dan jatuh.","camera":"Tahan sumbu gerak","changes":{"leaf":["melengkung","bebas"],"dew":["menggantung","menyentuh air"]},"evidence":"Daun memantul kembali dan tetes bergerak makin cepat."},
+   {"id":"ripple","frames":80,"subjects":["pond","dew","lotus"],"action":"Percikan diikuti riak dan teratai bergoyang.","camera":"Tahan hingga riak meluruh","changes":{"dew":["menyentuh air","menyatu"],"pond":["tenang","beriak"],"lotus":["diam","mengayun"]},"evidence":"Riak mencapai teratai sebelum bunga menanggapi."}
+ ]
+}

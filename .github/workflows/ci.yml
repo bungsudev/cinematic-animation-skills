@@ -1,0 +1,38 @@
+name: Validate and smoke-render
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m unittest discover -s tests -v
+      - run: python3 scripts/package.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: distribution-zips
+          path: dist/*.zip
+  hybrid-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t cinematic-animation:ci .
+      - name: Smoke render both backends
+        run: |
+          mkdir -p renders
+          chmod 777 renders
+          docker run --rm -v "$PWD/renders:/work" cinematic-animation:ci render /app/skill/assets/examples/hybrid-smoke.json --out /work/hybrid --preview
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hybrid-smoke
+          path: |
+            renders/hybrid/video.mp4
+            renders/hybrid/qa.json

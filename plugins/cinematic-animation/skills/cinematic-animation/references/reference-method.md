@@ -1,0 +1,5 @@
+# Reference workflow
+
+The supplied 78-second animation tutorial showed a rough bridge model versus a richer cinematic bridge view. Frame evidence: roughly 6.7s toy-like model; 13.3s realistic target; 20s base color; 26.7s normal map; 33.3s planar reflection; 40s warm lighting; 46.7s animated boats/traffic; 53.3s low-angle framing; 60s finishing/bloom. The intervening tutorial steps are roughness and atmosphere; do not assume its exact software, assets, or soundtrack. Do not redistribute the reference video or reproduce its distinctive artwork; generalize the technique to original scenes.
+
+The lesson is sequential control: "make realistic" is not an actionable production specification. Translate it into checkable geometry, material, reflection, illumination, motion, atmosphere, composition and post-production changes. For each pass document intended change, renderer-specific implementation, preview frame, and what to revise. Use realistic scale and local details instead of ornament for its own sake.

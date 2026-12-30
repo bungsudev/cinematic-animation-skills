@@ -1,0 +1,12 @@
+{
+  "frames":3,
+  "rules":[
+    {"id":"grasp","kind":"contact","a":"palm","b":"handle","tol":0.003,"stop":2},
+    {"id":"released","kind":"clearance","a":"palm","b":"handle","target":0.05,"tol":0.001,"start":2}
+  ],
+  "samples":[
+    {"frame":0,"palm":[1,0,1],"handle":[1,0,1]},
+    {"frame":1,"palm":[0.866,0.501,1],"handle":[0.866,0.5,1]},
+    {"frame":2,"palm":[0.75,0.52,1],"handle":[0.866,0.5,1]}
+  ]
+}

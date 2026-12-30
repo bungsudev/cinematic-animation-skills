@@ -1,0 +1,5512 @@
+{
+  "title": "Hybrid smoke test",
+  "width": 320,
+  "height": 180,
+  "fps": 6,
+  "shots": [
+    {
+      "id": "harbor-dolly",
+      "engine": "blender",
+      "duration": 0.3333333333333333,
+      "camera": {
+        "from": [
+          10,
+          -15,
+          5.2
+        ],
+        "to": [
+          8,
+          -14,
+          4.5
+        ],
+        "target": [
+          0,
+          2.4,
+          2.8
+        ],
+        "lens": 31
+      },
+      "objects": [
+        {
+          "id": "water",
+          "shape": "plane",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "size": [
+            85,
+            85,
+            1
+          ],
+          "material": {
+            "color": [
+              0.035,
+              0.11,
+              0.14
+            ],
+            "roughness": 0.17,
+            "metallic": 0.56,
+            "bump": 0.065,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "quay",
+          "shape": "box",
+          "position": [
+            0,
+            3,
+            0.25
+          ],
+          "size": [
+            28,
+            5,
+            0.5
+          ],
+          "material": {
+            "color": [
+              0.21,
+              0.23,
+              0.23
+            ],
+            "roughness": 0.83,
+            "metallic": 0,
+            "bump": 0.025,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "quay_edge",
+          "shape": "box",
+          "position": [
+            0,
+            0.35,
+            0.51
+          ],
+          "size": [
+            28,
+            0.22,
+            0.16
+          ],
+          "material": {
+            "color": [
+              0.37,
+              0.35,
+              0.3
+            ],
+            "roughness": 0.65,
+            "metallic": 0,
+            "bump": 0.012,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "building",
+          "shape": "box",
+          "position": [
+            0,
+            3.1,
+            2.0
+          ],
+          "size": [
+            6,
+            3.5,
+            3
+          ],
+          "material": {
+            "color": [
+              0.21,
+              0.13,
+              0.09
+            ],
+            "roughness": 0.66,
+            "metallic": 0,
+            "bump": 0.025,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "roof",
+          "shape": "box",
+          "position": [
+            0,
+            3.1,
+            3.65
+          ],
+          "size": [
+            6.5,
+            4,
+            0.27
+          ],
+          "material": {
+            "color": [
+              0.06,
+              0.08,
+              0.085
+            ],
+            "roughness": 0.43,
+            "metallic": 0.25,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "tower",
+          "shape": "cylinder",
+          "position": [
+            2.2,
+            3.0,
+            5
+          ],
+          "size": [
+            1.55,
+            1.55,
+            3.1
+          ],
+          "material": {
+            "color": [
+              0.36,
+              0.31,
+              0.21
+            ],
+            "roughness": 0.52,
+            "metallic": 0.1,
+            "bump": 0.02,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "tower_top",
+          "shape": "cylinder",
+          "position": [
+            2.2,
+            3,
+            6.72
+          ],
+          "size": [
+            1.97,
+            1.97,
+            0.35
+          ],
+          "material": {
+            "color": [
+              0.055,
+              0.07,
+              0.075
+            ],
+            "roughness": 0.35,
+            "metallic": 0.36,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "beacon",
+          "shape": "sphere",
+          "position": [
+            2.2,
+            3,
+            7.06
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.55
+          ],
+          "material": {
+            "color": [
+              1,
+              0.63,
+              0.18
+            ],
+            "roughness": 0.18,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 7
+          }
+        },
+        {
+          "id": "spire",
+          "shape": "cone",
+          "position": [
+            2.2,
+            3,
+            7.7
+          ],
+          "size": [
+            1.7,
+            1.7,
+            0.65
+          ],
+          "material": {
+            "color": [
+              0.07,
+              0.085,
+              0.09
+            ],
+            "roughness": 0.34,
+            "metallic": 0.35,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "window0_0",
+          "shape": "box",
+          "position": [
+            -2,
+            1.32,
+            1.35
+          ],
+          "size": [
+            0.9,
+            0.08,
+            0.72
+          ],
+          "material": {
+            "color": [
+              1,
+              0.51,
+              0.12
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 3
+          }
+        },
+        {
+          "id": "windowframe0_0_-1",
+          "shape": "box",
+          "position": [
+            -2.48,
+            1.26,
+            1.35
+          ],
+          "size": [
+            0.07,
+            0.08,
+            0.82
+          ],
+          "material": {
+            "color": [
+              0.06,
+              0.05,
+              0.04
+            ],
+            "roughness": 0.55,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "windowframe0_0_1",
+          "shape": "box",
+          "position": [
+            -1.52,
+            1.26,
+            1.35
+          ],
+          "size": [
+            0.07,
+            0.08,
+            0.82
+          ],
+          "material": {
+            "color": [
+              0.06,
+              0.05,
+              0.04
+            ],
+            "roughness": 0.55,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "windowbar0_0",
+          "shape": "box",
+          "position": [
+            -2,
+            1.24,
+            1.35
+          ],
+          "size": [
+            0.05,
+            0.05,
+            0.78
+          ],
+          "material": {
+            "color": [
+              0.07,
+              0.05,
+              0.04
+            ],
+            "roughness": 0.55,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "window0_1",
+          "shape": "box",
+          "position": [
+            -2,
+            1.32,
+            2.6
+          ],
+          "size": [
+            0.9,
+            0.08,
+            0.72
+          ],
+          "material": {
+            "color": [
+              1,
+              0.51,
+              0.12
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 3
+          }
+        },
+        {
+          "id": "windowframe0_1_-1",
+          "shape": "box",
+          "position": [
+            -2.48,
+            1.26,
+            2.6
+          ],
+          "size": [
+            0.07,
+            0.08,
+            0.82
+          ],
+          "material": {
+            "color": [
+              0.06,
+              0.05,
+              0.04
+            ],
+            "roughness": 0.55,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "windowframe0_1_1",
+          "shape": "box",
+          "position": [
+            -1.52,
+            1.26,
+            2.6
+          ],
+          "size": [
+            0.07,
+            0.08,
+            0.82
+          ],
+          "material": {
+            "color": [
+              0.06,
+              0.05,
+              0.04
+            ],
+            "roughness": 0.55,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "windowbar0_1",
+          "shape": "box",
+          "position": [
+            -2,
+            1.24,
+            2.6
+          ],
+          "size": [
+            0.05,
+            0.05,
+            0.78
+          ],
+          "material": {
+            "color": [
+              0.07,
+              0.05,
+              0.04
+            ],
+            "roughness": 0.55,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "window1_0",
+          "shape": "box",
+          "position": [
+            -0.5,
+            1.32,
+            1.35
+          ],
+          "size": [
+            0.9,
+            0.08,
+            0.72
+          ],
+          "material": {
+            "color": [
+              1,
+              0.51,
+              0.12
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 3
+          }
+        },
+        {
+          "id": "windowframe1_0_-1",
+          "shape": "box",
+          "position": [
+            -0.98,
+            1.26,
+            1.35
+          ],
+          "size": [
+            0.07,
+            0.08,
+            0.82
+          ],
+          "material": {
+            "color": [
+              0.06,
+              0.05,
+              0.04
+            ],
+            "roughness": 0.55,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "windowframe1_0_1",
+          "shape": "box",
+          "position": [
+            -0.020000000000000018,
+            1.26,
+            1.35
+          ],
+          "size": [
+            0.07,
+            0.08,
+            0.82
+          ],
+          "material": {
+            "color": [
+              0.06,
+              0.05,
+              0.04
+            ],
+            "roughness": 0.55,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "windowbar1_0",
+          "shape": "box",
+          "position": [
+            -0.5,
+            1.24,
+            1.35
+          ],
+          "size": [
+            0.05,
+            0.05,
+            0.78
+          ],
+          "material": {
+            "color": [
+              0.07,
+              0.05,
+              0.04
+            ],
+            "roughness": 0.55,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "window1_1",
+          "shape": "box",
+          "position": [
+            -0.5,
+            1.32,
+            2.6
+          ],
+          "size": [
+            0.9,
+            0.08,
+            0.72
+          ],
+          "material": {
+            "color": [
+              1,
+              0.51,
+              0.12
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 3
+          }
+        },
+        {
+          "id": "windowframe1_1_-1",
+          "shape": "box",
+          "position": [
+            -0.98,
+            1.26,
+            2.6
+          ],
+          "size": [
+            0.07,
+            0.08,
+            0.82
+          ],
+          "material": {
+            "color": [
+              0.06,
+              0.05,
+              0.04
+            ],
+            "roughness": 0.55,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "windowframe1_1_1",
+          "shape": "box",
+          "position": [
+            -0.020000000000000018,
+            1.26,
+            2.6
+          ],
+          "size": [
+            0.07,
+            0.08,
+            0.82
+          ],
+          "material": {
+            "color": [
+              0.06,
+              0.05,
+              0.04
+            ],
+            "roughness": 0.55,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "windowbar1_1",
+          "shape": "box",
+          "position": [
+            -0.5,
+            1.24,
+            2.6
+          ],
+          "size": [
+            0.05,
+            0.05,
+            0.78
+          ],
+          "material": {
+            "color": [
+              0.07,
+              0.05,
+              0.04
+            ],
+            "roughness": 0.55,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "window2_0",
+          "shape": "box",
+          "position": [
+            1.0,
+            1.32,
+            1.35
+          ],
+          "size": [
+            0.9,
+            0.08,
+            0.72
+          ],
+          "material": {
+            "color": [
+              1,
+              0.51,
+              0.12
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 3
+          }
+        },
+        {
+          "id": "windowframe2_0_-1",
+          "shape": "box",
+          "position": [
+            0.52,
+            1.26,
+            1.35
+          ],
+          "size": [
+            0.07,
+            0.08,
+            0.82
+          ],
+          "material": {
+            "color": [
+              0.06,
+              0.05,
+              0.04
+            ],
+            "roughness": 0.55,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "windowframe2_0_1",
+          "shape": "box",
+          "position": [
+            1.48,
+            1.26,
+            1.35
+          ],
+          "size": [
+            0.07,
+            0.08,
+            0.82
+          ],
+          "material": {
+            "color": [
+              0.06,
+              0.05,
+              0.04
+            ],
+            "roughness": 0.55,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "windowbar2_0",
+          "shape": "box",
+          "position": [
+            1.0,
+            1.24,
+            1.35
+          ],
+          "size": [
+            0.05,
+            0.05,
+            0.78
+          ],
+          "material": {
+            "color": [
+              0.07,
+              0.05,
+              0.04
+            ],
+            "roughness": 0.55,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "window2_1",
+          "shape": "box",
+          "position": [
+            1.0,
+            1.32,
+            2.6
+          ],
+          "size": [
+            0.9,
+            0.08,
+            0.72
+          ],
+          "material": {
+            "color": [
+              1,
+              0.51,
+              0.12
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 3
+          }
+        },
+        {
+          "id": "windowframe2_1_-1",
+          "shape": "box",
+          "position": [
+            0.52,
+            1.26,
+            2.6
+          ],
+          "size": [
+            0.07,
+            0.08,
+            0.82
+          ],
+          "material": {
+            "color": [
+              0.06,
+              0.05,
+              0.04
+            ],
+            "roughness": 0.55,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "windowframe2_1_1",
+          "shape": "box",
+          "position": [
+            1.48,
+            1.26,
+            2.6
+          ],
+          "size": [
+            0.07,
+            0.08,
+            0.82
+          ],
+          "material": {
+            "color": [
+              0.06,
+              0.05,
+              0.04
+            ],
+            "roughness": 0.55,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "windowbar2_1",
+          "shape": "box",
+          "position": [
+            1.0,
+            1.24,
+            2.6
+          ],
+          "size": [
+            0.05,
+            0.05,
+            0.78
+          ],
+          "material": {
+            "color": [
+              0.07,
+              0.05,
+              0.04
+            ],
+            "roughness": 0.55,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "bollard0",
+          "shape": "cylinder",
+          "position": [
+            -12,
+            0.68,
+            0.64
+          ],
+          "size": [
+            0.23,
+            0.23,
+            0.43
+          ],
+          "material": {
+            "color": [
+              0.07,
+              0.09,
+              0.09
+            ],
+            "roughness": 0.38,
+            "metallic": 0.45,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "lamp_post0",
+          "shape": "cylinder",
+          "position": [
+            -12,
+            1.05,
+            1.65
+          ],
+          "size": [
+            0.1,
+            0.1,
+            2.3
+          ],
+          "material": {
+            "color": [
+              0.075,
+              0.085,
+              0.08
+            ],
+            "roughness": 0.35,
+            "metallic": 0.45,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "lamp0",
+          "shape": "sphere",
+          "position": [
+            -12,
+            1.05,
+            2.84
+          ],
+          "size": [
+            0.27,
+            0.27,
+            0.29
+          ],
+          "material": {
+            "color": [
+              1,
+              0.55,
+              0.18
+            ],
+            "roughness": 0.22,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 4
+          }
+        },
+        {
+          "id": "bollard1",
+          "shape": "cylinder",
+          "position": [
+            -9,
+            0.68,
+            0.64
+          ],
+          "size": [
+            0.23,
+            0.23,
+            0.43
+          ],
+          "material": {
+            "color": [
+              0.07,
+              0.09,
+              0.09
+            ],
+            "roughness": 0.38,
+            "metallic": 0.45,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "bollard2",
+          "shape": "cylinder",
+          "position": [
+            -6,
+            0.68,
+            0.64
+          ],
+          "size": [
+            0.23,
+            0.23,
+            0.43
+          ],
+          "material": {
+            "color": [
+              0.07,
+              0.09,
+              0.09
+            ],
+            "roughness": 0.38,
+            "metallic": 0.45,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "lamp_post2",
+          "shape": "cylinder",
+          "position": [
+            -6,
+            1.05,
+            1.65
+          ],
+          "size": [
+            0.1,
+            0.1,
+            2.3
+          ],
+          "material": {
+            "color": [
+              0.075,
+              0.085,
+              0.08
+            ],
+            "roughness": 0.35,
+            "metallic": 0.45,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "lamp2",
+          "shape": "sphere",
+          "position": [
+            -6,
+            1.05,
+            2.84
+          ],
+          "size": [
+            0.27,
+            0.27,
+            0.29
+          ],
+          "material": {
+            "color": [
+              1,
+              0.55,
+              0.18
+            ],
+            "roughness": 0.22,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 4
+          }
+        },
+        {
+          "id": "bollard3",
+          "shape": "cylinder",
+          "position": [
+            -3,
+            0.68,
+            0.64
+          ],
+          "size": [
+            0.23,
+            0.23,
+            0.43
+          ],
+          "material": {
+            "color": [
+              0.07,
+              0.09,
+              0.09
+            ],
+            "roughness": 0.38,
+            "metallic": 0.45,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "bollard4",
+          "shape": "cylinder",
+          "position": [
+            0,
+            0.68,
+            0.64
+          ],
+          "size": [
+            0.23,
+            0.23,
+            0.43
+          ],
+          "material": {
+            "color": [
+              0.07,
+              0.09,
+              0.09
+            ],
+            "roughness": 0.38,
+            "metallic": 0.45,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "lamp_post4",
+          "shape": "cylinder",
+          "position": [
+            0,
+            1.05,
+            1.65
+          ],
+          "size": [
+            0.1,
+            0.1,
+            2.3
+          ],
+          "material": {
+            "color": [
+              0.075,
+              0.085,
+              0.08
+            ],
+            "roughness": 0.35,
+            "metallic": 0.45,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "lamp4",
+          "shape": "sphere",
+          "position": [
+            0,
+            1.05,
+            2.84
+          ],
+          "size": [
+            0.27,
+            0.27,
+            0.29
+          ],
+          "material": {
+            "color": [
+              1,
+              0.55,
+              0.18
+            ],
+            "roughness": 0.22,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 4
+          }
+        },
+        {
+          "id": "bollard5",
+          "shape": "cylinder",
+          "position": [
+            3,
+            0.68,
+            0.64
+          ],
+          "size": [
+            0.23,
+            0.23,
+            0.43
+          ],
+          "material": {
+            "color": [
+              0.07,
+              0.09,
+              0.09
+            ],
+            "roughness": 0.38,
+            "metallic": 0.45,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "bollard6",
+          "shape": "cylinder",
+          "position": [
+            6,
+            0.68,
+            0.64
+          ],
+          "size": [
+            0.23,
+            0.23,
+            0.43
+          ],
+          "material": {
+            "color": [
+              0.07,
+              0.09,
+              0.09
+            ],
+            "roughness": 0.38,
+            "metallic": 0.45,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "lamp_post6",
+          "shape": "cylinder",
+          "position": [
+            6,
+            1.05,
+            1.65
+          ],
+          "size": [
+            0.1,
+            0.1,
+            2.3
+          ],
+          "material": {
+            "color": [
+              0.075,
+              0.085,
+              0.08
+            ],
+            "roughness": 0.35,
+            "metallic": 0.45,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "lamp6",
+          "shape": "sphere",
+          "position": [
+            6,
+            1.05,
+            2.84
+          ],
+          "size": [
+            0.27,
+            0.27,
+            0.29
+          ],
+          "material": {
+            "color": [
+              1,
+              0.55,
+              0.18
+            ],
+            "roughness": 0.22,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 4
+          }
+        },
+        {
+          "id": "bollard7",
+          "shape": "cylinder",
+          "position": [
+            9,
+            0.68,
+            0.64
+          ],
+          "size": [
+            0.23,
+            0.23,
+            0.43
+          ],
+          "material": {
+            "color": [
+              0.07,
+              0.09,
+              0.09
+            ],
+            "roughness": 0.38,
+            "metallic": 0.45,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "bollard8",
+          "shape": "cylinder",
+          "position": [
+            12,
+            0.68,
+            0.64
+          ],
+          "size": [
+            0.23,
+            0.23,
+            0.43
+          ],
+          "material": {
+            "color": [
+              0.07,
+              0.09,
+              0.09
+            ],
+            "roughness": 0.38,
+            "metallic": 0.45,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "lamp_post8",
+          "shape": "cylinder",
+          "position": [
+            12,
+            1.05,
+            1.65
+          ],
+          "size": [
+            0.1,
+            0.1,
+            2.3
+          ],
+          "material": {
+            "color": [
+              0.075,
+              0.085,
+              0.08
+            ],
+            "roughness": 0.35,
+            "metallic": 0.45,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "lamp8",
+          "shape": "sphere",
+          "position": [
+            12,
+            1.05,
+            2.84
+          ],
+          "size": [
+            0.27,
+            0.27,
+            0.29
+          ],
+          "material": {
+            "color": [
+              1,
+              0.55,
+              0.18
+            ],
+            "roughness": 0.22,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 4
+          }
+        },
+        {
+          "id": "background0",
+          "shape": "box",
+          "position": [
+            -25.0,
+            9,
+            1.9591401976868257
+          ],
+          "size": [
+            3.0375161328340003,
+            4,
+            3.9182803953736514
+          ],
+          "material": {
+            "color": [
+              0.09,
+              0.12,
+              0.13
+            ],
+            "roughness": 0.7,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "distantlight0_0",
+          "shape": "box",
+          "position": [
+            -25.8,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight0_1",
+          "shape": "box",
+          "position": [
+            -25.0,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight0_2",
+          "shape": "box",
+          "position": [
+            -24.2,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "background1",
+          "shape": "box",
+          "position": [
+            -20.2,
+            9,
+            1.4125439775536788
+          ],
+          "size": [
+            3.3348161072232343,
+            4,
+            2.8250879551073576
+          ],
+          "material": {
+            "color": [
+              0.09,
+              0.12,
+              0.13
+            ],
+            "roughness": 0.7,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "distantlight1_0",
+          "shape": "box",
+          "position": [
+            -21.0,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight1_1",
+          "shape": "box",
+          "position": [
+            -20.2,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight1_2",
+          "shape": "box",
+          "position": [
+            -19.4,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "background2",
+          "shape": "box",
+          "position": [
+            -15.4,
+            9,
+            2.1047068212460185
+          ],
+          "size": [
+            4.015049231134367,
+            4,
+            4.209413642492037
+          ],
+          "material": {
+            "color": [
+              0.09,
+              0.12,
+              0.13
+            ],
+            "roughness": 0.7,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "distantlight2_0",
+          "shape": "box",
+          "position": [
+            -16.2,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight2_1",
+          "shape": "box",
+          "position": [
+            -15.399999999999999,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight2_2",
+          "shape": "box",
+          "position": [
+            -14.6,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "background3",
+          "shape": "box",
+          "position": [
+            -10.600000000000001,
+            9,
+            2.338269351557268
+          ],
+          "size": [
+            3.130408248944124,
+            4,
+            4.676538703114536
+          ],
+          "material": {
+            "color": [
+              0.09,
+              0.12,
+              0.13
+            ],
+            "roughness": 0.7,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "distantlight3_0",
+          "shape": "box",
+          "position": [
+            -11.400000000000002,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight3_1",
+          "shape": "box",
+          "position": [
+            -10.600000000000001,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight3_2",
+          "shape": "box",
+          "position": [
+            -9.800000000000002,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "background4",
+          "shape": "box",
+          "position": [
+            -5.800000000000001,
+            9,
+            1.6328827295279056
+          ],
+          "size": [
+            3.0446958291571056,
+            4,
+            3.265765459055811
+          ],
+          "material": {
+            "color": [
+              0.09,
+              0.12,
+              0.13
+            ],
+            "roughness": 0.7,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "distantlight4_0",
+          "shape": "box",
+          "position": [
+            -6.6000000000000005,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight4_1",
+          "shape": "box",
+          "position": [
+            -5.800000000000001,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight4_2",
+          "shape": "box",
+          "position": [
+            -5.0,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "background5",
+          "shape": "box",
+          "position": [
+            -1.0,
+            9,
+            1.327956962205405
+          ],
+          "size": [
+            3.758032932155044,
+            4,
+            2.65591392441081
+          ],
+          "material": {
+            "color": [
+              0.09,
+              0.12,
+              0.13
+            ],
+            "roughness": 0.7,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "distantlight5_0",
+          "shape": "box",
+          "position": [
+            -1.8,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight5_1",
+          "shape": "box",
+          "position": [
+            -1.0,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight5_2",
+          "shape": "box",
+          "position": [
+            -0.19999999999999996,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "background6",
+          "shape": "box",
+          "position": [
+            3.799999999999997,
+            9,
+            1.0398039545257953
+          ],
+          "size": [
+            3.2982564760299726,
+            4,
+            2.0796079090515907
+          ],
+          "material": {
+            "color": [
+              0.09,
+              0.12,
+              0.13
+            ],
+            "roughness": 0.7,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "distantlight6_0",
+          "shape": "box",
+          "position": [
+            2.9999999999999973,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight6_1",
+          "shape": "box",
+          "position": [
+            3.799999999999997,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight6_2",
+          "shape": "box",
+          "position": [
+            4.599999999999998,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "background7",
+          "shape": "box",
+          "position": [
+            8.600000000000001,
+            9,
+            1.974826656669285
+          ],
+          "size": [
+            3.817412220904825,
+            4,
+            3.94965331333857
+          ],
+          "material": {
+            "color": [
+              0.09,
+              0.12,
+              0.13
+            ],
+            "roughness": 0.7,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "distantlight7_0",
+          "shape": "box",
+          "position": [
+            7.800000000000002,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight7_1",
+          "shape": "box",
+          "position": [
+            8.600000000000001,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight7_2",
+          "shape": "box",
+          "position": [
+            9.400000000000002,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "background8",
+          "shape": "box",
+          "position": [
+            13.399999999999999,
+            9,
+            1.330660933061045
+          ],
+          "size": [
+            3.883898525813863,
+            4,
+            2.66132186612209
+          ],
+          "material": {
+            "color": [
+              0.09,
+              0.12,
+              0.13
+            ],
+            "roughness": 0.7,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "distantlight8_0",
+          "shape": "box",
+          "position": [
+            12.599999999999998,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight8_1",
+          "shape": "box",
+          "position": [
+            13.399999999999999,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight8_2",
+          "shape": "box",
+          "position": [
+            14.199999999999998,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "background9",
+          "shape": "box",
+          "position": [
+            18.199999999999996,
+            9,
+            2.21414568501674
+          ],
+          "size": [
+            3.0097481395170913,
+            4,
+            4.42829137003348
+          ],
+          "material": {
+            "color": [
+              0.09,
+              0.12,
+              0.13
+            ],
+            "roughness": 0.7,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "distantlight9_0",
+          "shape": "box",
+          "position": [
+            17.399999999999995,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight9_1",
+          "shape": "box",
+          "position": [
+            18.199999999999996,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight9_2",
+          "shape": "box",
+          "position": [
+            18.999999999999996,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "background10",
+          "shape": "box",
+          "position": [
+            23.0,
+            9,
+            2.208728877749212
+          ],
+          "size": [
+            4.0472090924823405,
+            4,
+            4.417457755498424
+          ],
+          "material": {
+            "color": [
+              0.09,
+              0.12,
+              0.13
+            ],
+            "roughness": 0.7,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "distantlight10_0",
+          "shape": "box",
+          "position": [
+            22.2,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight10_1",
+          "shape": "box",
+          "position": [
+            23.0,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight10_2",
+          "shape": "box",
+          "position": [
+            23.8,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "boat_hull",
+          "shape": "box",
+          "position": [
+            -4,
+            -3,
+            0.17
+          ],
+          "size": [
+            3.1,
+            0.95,
+            0.35
+          ],
+          "material": {
+            "color": [
+              0.085,
+              0.19,
+              0.2
+            ],
+            "roughness": 0.3,
+            "metallic": 0.2,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          },
+          "moveTo": [
+            -1.6,
+            -3,
+            0.17
+          ]
+        },
+        {
+          "id": "boat_cabin",
+          "shape": "box",
+          "position": [
+            -4.4,
+            -3,
+            0.59
+          ],
+          "size": [
+            1.25,
+            0.72,
+            0.7
+          ],
+          "material": {
+            "color": [
+              0.54,
+              0.41,
+              0.22
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          },
+          "moveTo": [
+            -2.0000000000000004,
+            -3,
+            0.59
+          ]
+        },
+        {
+          "id": "boat_glass",
+          "shape": "box",
+          "position": [
+            -4.35,
+            -3.37,
+            0.67
+          ],
+          "size": [
+            0.7,
+            0.06,
+            0.34
+          ],
+          "material": {
+            "color": [
+              1,
+              0.54,
+              0.18
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 2.5
+          },
+          "moveTo": [
+            -1.9499999999999997,
+            -3.37,
+            0.67
+          ]
+        },
+        {
+          "id": "boat_boat_light",
+          "shape": "sphere",
+          "position": [
+            -4.45,
+            -3,
+            1.04
+          ],
+          "size": [
+            0.17,
+            0.17,
+            0.13
+          ],
+          "material": {
+            "color": [
+              1,
+              0.22,
+              0.09
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 5
+          },
+          "moveTo": [
+            -2.0500000000000003,
+            -3,
+            1.04
+          ]
+        }
+      ],
+      "lighting": {
+        "world": [
+          0.085,
+          0.125,
+          0.22
+        ],
+        "worldStrength": 0.6,
+        "sunRotation": [
+          36,
+          -57,
+          -25
+        ],
+        "sunColor": [
+          1,
+          0.53,
+          0.25
+        ],
+        "sunStrength": 2.2,
+        "fog": 0.008,
+        "bloom": true,
+        "points": [
+          {
+            "position": [
+              -12,
+              1,
+              2.8
+            ],
+            "color": [
+              1,
+              0.43,
+              0.13
+            ],
+            "power": 150,
+            "radius": 0.36
+          },
+          {
+            "position": [
+              -6,
+              1,
+              2.8
+            ],
+            "color": [
+              1,
+              0.43,
+              0.13
+            ],
+            "power": 150,
+            "radius": 0.36
+          },
+          {
+            "position": [
+              0,
+              1,
+              2.8
+            ],
+            "color": [
+              1,
+              0.43,
+              0.13
+            ],
+            "power": 150,
+            "radius": 0.36
+          },
+          {
+            "position": [
+              6,
+              1,
+              2.8
+            ],
+            "color": [
+              1,
+              0.43,
+              0.13
+            ],
+            "power": 150,
+            "radius": 0.36
+          },
+          {
+            "position": [
+              12,
+              1,
+              2.8
+            ],
+            "color": [
+              1,
+              0.43,
+              0.13
+            ],
+            "power": 150,
+            "radius": 0.36
+          },
+          {
+            "position": [
+              2.2,
+              3,
+              7
+            ],
+            "color": [
+              1,
+              0.5,
+              0.17
+            ],
+            "power": 260,
+            "radius": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "web-smoke",
+      "engine": "three",
+      "duration": 0.3333333333333333,
+      "camera": {
+        "from": [
+          10,
+          -15,
+          5.2
+        ],
+        "to": [
+          8,
+          -14,
+          4.5
+        ],
+        "target": [
+          0,
+          2.4,
+          2.8
+        ],
+        "lens": 31
+      },
+      "objects": [
+        {
+          "id": "water",
+          "shape": "plane",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "size": [
+            85,
+            85,
+            1
+          ],
+          "material": {
+            "color": [
+              0.035,
+              0.11,
+              0.14
+            ],
+            "roughness": 0.17,
+            "metallic": 0.56,
+            "bump": 0.065,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "quay",
+          "shape": "box",
+          "position": [
+            0,
+            3,
+            0.25
+          ],
+          "size": [
+            28,
+            5,
+            0.5
+          ],
+          "material": {
+            "color": [
+              0.21,
+              0.23,
+              0.23
+            ],
+            "roughness": 0.83,
+            "metallic": 0,
+            "bump": 0.025,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "quay_edge",
+          "shape": "box",
+          "position": [
+            0,
+            0.35,
+            0.51
+          ],
+          "size": [
+            28,
+            0.22,
+            0.16
+          ],
+          "material": {
+            "color": [
+              0.37,
+              0.35,
+              0.3
+            ],
+            "roughness": 0.65,
+            "metallic": 0,
+            "bump": 0.012,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "building",
+          "shape": "box",
+          "position": [
+            0,
+            3.1,
+            2.0
+          ],
+          "size": [
+            6,
+            3.5,
+            3
+          ],
+          "material": {
+            "color": [
+              0.21,
+              0.13,
+              0.09
+            ],
+            "roughness": 0.66,
+            "metallic": 0,
+            "bump": 0.025,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "roof",
+          "shape": "box",
+          "position": [
+            0,
+            3.1,
+            3.65
+          ],
+          "size": [
+            6.5,
+            4,
+            0.27
+          ],
+          "material": {
+            "color": [
+              0.06,
+              0.08,
+              0.085
+            ],
+            "roughness": 0.43,
+            "metallic": 0.25,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "tower",
+          "shape": "cylinder",
+          "position": [
+            2.2,
+            3.0,
+            5
+          ],
+          "size": [
+            1.55,
+            1.55,
+            3.1
+          ],
+          "material": {
+            "color": [
+              0.36,
+              0.31,
+              0.21
+            ],
+            "roughness": 0.52,
+            "metallic": 0.1,
+            "bump": 0.02,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "tower_top",
+          "shape": "cylinder",
+          "position": [
+            2.2,
+            3,
+            6.72
+          ],
+          "size": [
+            1.97,
+            1.97,
+            0.35
+          ],
+          "material": {
+            "color": [
+              0.055,
+              0.07,
+              0.075
+            ],
+            "roughness": 0.35,
+            "metallic": 0.36,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "beacon",
+          "shape": "sphere",
+          "position": [
+            2.2,
+            3,
+            7.06
+          ],
+          "size": [
+            0.7,
+            0.7,
+            0.55
+          ],
+          "material": {
+            "color": [
+              1,
+              0.63,
+              0.18
+            ],
+            "roughness": 0.18,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 7
+          }
+        },
+        {
+          "id": "spire",
+          "shape": "cone",
+          "position": [
+            2.2,
+            3,
+            7.7
+          ],
+          "size": [
+            1.7,
+            1.7,
+            0.65
+          ],
+          "material": {
+            "color": [
+              0.07,
+              0.085,
+              0.09
+            ],
+            "roughness": 0.34,
+            "metallic": 0.35,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "window0_0",
+          "shape": "box",
+          "position": [
+            -2,
+            1.32,
+            1.35
+          ],
+          "size": [
+            0.9,
+            0.08,
+            0.72
+          ],
+          "material": {
+            "color": [
+              1,
+              0.51,
+              0.12
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 3
+          }
+        },
+        {
+          "id": "windowframe0_0_-1",
+          "shape": "box",
+          "position": [
+            -2.48,
+            1.26,
+            1.35
+          ],
+          "size": [
+            0.07,
+            0.08,
+            0.82
+          ],
+          "material": {
+            "color": [
+              0.06,
+              0.05,
+              0.04
+            ],
+            "roughness": 0.55,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "windowframe0_0_1",
+          "shape": "box",
+          "position": [
+            -1.52,
+            1.26,
+            1.35
+          ],
+          "size": [
+            0.07,
+            0.08,
+            0.82
+          ],
+          "material": {
+            "color": [
+              0.06,
+              0.05,
+              0.04
+            ],
+            "roughness": 0.55,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "windowbar0_0",
+          "shape": "box",
+          "position": [
+            -2,
+            1.24,
+            1.35
+          ],
+          "size": [
+            0.05,
+            0.05,
+            0.78
+          ],
+          "material": {
+            "color": [
+              0.07,
+              0.05,
+              0.04
+            ],
+            "roughness": 0.55,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "window0_1",
+          "shape": "box",
+          "position": [
+            -2,
+            1.32,
+            2.6
+          ],
+          "size": [
+            0.9,
+            0.08,
+            0.72
+          ],
+          "material": {
+            "color": [
+              1,
+              0.51,
+              0.12
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 3
+          }
+        },
+        {
+          "id": "windowframe0_1_-1",
+          "shape": "box",
+          "position": [
+            -2.48,
+            1.26,
+            2.6
+          ],
+          "size": [
+            0.07,
+            0.08,
+            0.82
+          ],
+          "material": {
+            "color": [
+              0.06,
+              0.05,
+              0.04
+            ],
+            "roughness": 0.55,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "windowframe0_1_1",
+          "shape": "box",
+          "position": [
+            -1.52,
+            1.26,
+            2.6
+          ],
+          "size": [
+            0.07,
+            0.08,
+            0.82
+          ],
+          "material": {
+            "color": [
+              0.06,
+              0.05,
+              0.04
+            ],
+            "roughness": 0.55,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "windowbar0_1",
+          "shape": "box",
+          "position": [
+            -2,
+            1.24,
+            2.6
+          ],
+          "size": [
+            0.05,
+            0.05,
+            0.78
+          ],
+          "material": {
+            "color": [
+              0.07,
+              0.05,
+              0.04
+            ],
+            "roughness": 0.55,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "window1_0",
+          "shape": "box",
+          "position": [
+            -0.5,
+            1.32,
+            1.35
+          ],
+          "size": [
+            0.9,
+            0.08,
+            0.72
+          ],
+          "material": {
+            "color": [
+              1,
+              0.51,
+              0.12
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 3
+          }
+        },
+        {
+          "id": "windowframe1_0_-1",
+          "shape": "box",
+          "position": [
+            -0.98,
+            1.26,
+            1.35
+          ],
+          "size": [
+            0.07,
+            0.08,
+            0.82
+          ],
+          "material": {
+            "color": [
+              0.06,
+              0.05,
+              0.04
+            ],
+            "roughness": 0.55,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "windowframe1_0_1",
+          "shape": "box",
+          "position": [
+            -0.020000000000000018,
+            1.26,
+            1.35
+          ],
+          "size": [
+            0.07,
+            0.08,
+            0.82
+          ],
+          "material": {
+            "color": [
+              0.06,
+              0.05,
+              0.04
+            ],
+            "roughness": 0.55,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "windowbar1_0",
+          "shape": "box",
+          "position": [
+            -0.5,
+            1.24,
+            1.35
+          ],
+          "size": [
+            0.05,
+            0.05,
+            0.78
+          ],
+          "material": {
+            "color": [
+              0.07,
+              0.05,
+              0.04
+            ],
+            "roughness": 0.55,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "window1_1",
+          "shape": "box",
+          "position": [
+            -0.5,
+            1.32,
+            2.6
+          ],
+          "size": [
+            0.9,
+            0.08,
+            0.72
+          ],
+          "material": {
+            "color": [
+              1,
+              0.51,
+              0.12
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 3
+          }
+        },
+        {
+          "id": "windowframe1_1_-1",
+          "shape": "box",
+          "position": [
+            -0.98,
+            1.26,
+            2.6
+          ],
+          "size": [
+            0.07,
+            0.08,
+            0.82
+          ],
+          "material": {
+            "color": [
+              0.06,
+              0.05,
+              0.04
+            ],
+            "roughness": 0.55,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "windowframe1_1_1",
+          "shape": "box",
+          "position": [
+            -0.020000000000000018,
+            1.26,
+            2.6
+          ],
+          "size": [
+            0.07,
+            0.08,
+            0.82
+          ],
+          "material": {
+            "color": [
+              0.06,
+              0.05,
+              0.04
+            ],
+            "roughness": 0.55,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "windowbar1_1",
+          "shape": "box",
+          "position": [
+            -0.5,
+            1.24,
+            2.6
+          ],
+          "size": [
+            0.05,
+            0.05,
+            0.78
+          ],
+          "material": {
+            "color": [
+              0.07,
+              0.05,
+              0.04
+            ],
+            "roughness": 0.55,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "window2_0",
+          "shape": "box",
+          "position": [
+            1.0,
+            1.32,
+            1.35
+          ],
+          "size": [
+            0.9,
+            0.08,
+            0.72
+          ],
+          "material": {
+            "color": [
+              1,
+              0.51,
+              0.12
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 3
+          }
+        },
+        {
+          "id": "windowframe2_0_-1",
+          "shape": "box",
+          "position": [
+            0.52,
+            1.26,
+            1.35
+          ],
+          "size": [
+            0.07,
+            0.08,
+            0.82
+          ],
+          "material": {
+            "color": [
+              0.06,
+              0.05,
+              0.04
+            ],
+            "roughness": 0.55,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "windowframe2_0_1",
+          "shape": "box",
+          "position": [
+            1.48,
+            1.26,
+            1.35
+          ],
+          "size": [
+            0.07,
+            0.08,
+            0.82
+          ],
+          "material": {
+            "color": [
+              0.06,
+              0.05,
+              0.04
+            ],
+            "roughness": 0.55,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "windowbar2_0",
+          "shape": "box",
+          "position": [
+            1.0,
+            1.24,
+            1.35
+          ],
+          "size": [
+            0.05,
+            0.05,
+            0.78
+          ],
+          "material": {
+            "color": [
+              0.07,
+              0.05,
+              0.04
+            ],
+            "roughness": 0.55,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "window2_1",
+          "shape": "box",
+          "position": [
+            1.0,
+            1.32,
+            2.6
+          ],
+          "size": [
+            0.9,
+            0.08,
+            0.72
+          ],
+          "material": {
+            "color": [
+              1,
+              0.51,
+              0.12
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 3
+          }
+        },
+        {
+          "id": "windowframe2_1_-1",
+          "shape": "box",
+          "position": [
+            0.52,
+            1.26,
+            2.6
+          ],
+          "size": [
+            0.07,
+            0.08,
+            0.82
+          ],
+          "material": {
+            "color": [
+              0.06,
+              0.05,
+              0.04
+            ],
+            "roughness": 0.55,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "windowframe2_1_1",
+          "shape": "box",
+          "position": [
+            1.48,
+            1.26,
+            2.6
+          ],
+          "size": [
+            0.07,
+            0.08,
+            0.82
+          ],
+          "material": {
+            "color": [
+              0.06,
+              0.05,
+              0.04
+            ],
+            "roughness": 0.55,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "windowbar2_1",
+          "shape": "box",
+          "position": [
+            1.0,
+            1.24,
+            2.6
+          ],
+          "size": [
+            0.05,
+            0.05,
+            0.78
+          ],
+          "material": {
+            "color": [
+              0.07,
+              0.05,
+              0.04
+            ],
+            "roughness": 0.55,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "bollard0",
+          "shape": "cylinder",
+          "position": [
+            -12,
+            0.68,
+            0.64
+          ],
+          "size": [
+            0.23,
+            0.23,
+            0.43
+          ],
+          "material": {
+            "color": [
+              0.07,
+              0.09,
+              0.09
+            ],
+            "roughness": 0.38,
+            "metallic": 0.45,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "lamp_post0",
+          "shape": "cylinder",
+          "position": [
+            -12,
+            1.05,
+            1.65
+          ],
+          "size": [
+            0.1,
+            0.1,
+            2.3
+          ],
+          "material": {
+            "color": [
+              0.075,
+              0.085,
+              0.08
+            ],
+            "roughness": 0.35,
+            "metallic": 0.45,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "lamp0",
+          "shape": "sphere",
+          "position": [
+            -12,
+            1.05,
+            2.84
+          ],
+          "size": [
+            0.27,
+            0.27,
+            0.29
+          ],
+          "material": {
+            "color": [
+              1,
+              0.55,
+              0.18
+            ],
+            "roughness": 0.22,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 4
+          }
+        },
+        {
+          "id": "bollard1",
+          "shape": "cylinder",
+          "position": [
+            -9,
+            0.68,
+            0.64
+          ],
+          "size": [
+            0.23,
+            0.23,
+            0.43
+          ],
+          "material": {
+            "color": [
+              0.07,
+              0.09,
+              0.09
+            ],
+            "roughness": 0.38,
+            "metallic": 0.45,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "bollard2",
+          "shape": "cylinder",
+          "position": [
+            -6,
+            0.68,
+            0.64
+          ],
+          "size": [
+            0.23,
+            0.23,
+            0.43
+          ],
+          "material": {
+            "color": [
+              0.07,
+              0.09,
+              0.09
+            ],
+            "roughness": 0.38,
+            "metallic": 0.45,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "lamp_post2",
+          "shape": "cylinder",
+          "position": [
+            -6,
+            1.05,
+            1.65
+          ],
+          "size": [
+            0.1,
+            0.1,
+            2.3
+          ],
+          "material": {
+            "color": [
+              0.075,
+              0.085,
+              0.08
+            ],
+            "roughness": 0.35,
+            "metallic": 0.45,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "lamp2",
+          "shape": "sphere",
+          "position": [
+            -6,
+            1.05,
+            2.84
+          ],
+          "size": [
+            0.27,
+            0.27,
+            0.29
+          ],
+          "material": {
+            "color": [
+              1,
+              0.55,
+              0.18
+            ],
+            "roughness": 0.22,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 4
+          }
+        },
+        {
+          "id": "bollard3",
+          "shape": "cylinder",
+          "position": [
+            -3,
+            0.68,
+            0.64
+          ],
+          "size": [
+            0.23,
+            0.23,
+            0.43
+          ],
+          "material": {
+            "color": [
+              0.07,
+              0.09,
+              0.09
+            ],
+            "roughness": 0.38,
+            "metallic": 0.45,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "bollard4",
+          "shape": "cylinder",
+          "position": [
+            0,
+            0.68,
+            0.64
+          ],
+          "size": [
+            0.23,
+            0.23,
+            0.43
+          ],
+          "material": {
+            "color": [
+              0.07,
+              0.09,
+              0.09
+            ],
+            "roughness": 0.38,
+            "metallic": 0.45,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "lamp_post4",
+          "shape": "cylinder",
+          "position": [
+            0,
+            1.05,
+            1.65
+          ],
+          "size": [
+            0.1,
+            0.1,
+            2.3
+          ],
+          "material": {
+            "color": [
+              0.075,
+              0.085,
+              0.08
+            ],
+            "roughness": 0.35,
+            "metallic": 0.45,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "lamp4",
+          "shape": "sphere",
+          "position": [
+            0,
+            1.05,
+            2.84
+          ],
+          "size": [
+            0.27,
+            0.27,
+            0.29
+          ],
+          "material": {
+            "color": [
+              1,
+              0.55,
+              0.18
+            ],
+            "roughness": 0.22,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 4
+          }
+        },
+        {
+          "id": "bollard5",
+          "shape": "cylinder",
+          "position": [
+            3,
+            0.68,
+            0.64
+          ],
+          "size": [
+            0.23,
+            0.23,
+            0.43
+          ],
+          "material": {
+            "color": [
+              0.07,
+              0.09,
+              0.09
+            ],
+            "roughness": 0.38,
+            "metallic": 0.45,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "bollard6",
+          "shape": "cylinder",
+          "position": [
+            6,
+            0.68,
+            0.64
+          ],
+          "size": [
+            0.23,
+            0.23,
+            0.43
+          ],
+          "material": {
+            "color": [
+              0.07,
+              0.09,
+              0.09
+            ],
+            "roughness": 0.38,
+            "metallic": 0.45,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "lamp_post6",
+          "shape": "cylinder",
+          "position": [
+            6,
+            1.05,
+            1.65
+          ],
+          "size": [
+            0.1,
+            0.1,
+            2.3
+          ],
+          "material": {
+            "color": [
+              0.075,
+              0.085,
+              0.08
+            ],
+            "roughness": 0.35,
+            "metallic": 0.45,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "lamp6",
+          "shape": "sphere",
+          "position": [
+            6,
+            1.05,
+            2.84
+          ],
+          "size": [
+            0.27,
+            0.27,
+            0.29
+          ],
+          "material": {
+            "color": [
+              1,
+              0.55,
+              0.18
+            ],
+            "roughness": 0.22,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 4
+          }
+        },
+        {
+          "id": "bollard7",
+          "shape": "cylinder",
+          "position": [
+            9,
+            0.68,
+            0.64
+          ],
+          "size": [
+            0.23,
+            0.23,
+            0.43
+          ],
+          "material": {
+            "color": [
+              0.07,
+              0.09,
+              0.09
+            ],
+            "roughness": 0.38,
+            "metallic": 0.45,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "bollard8",
+          "shape": "cylinder",
+          "position": [
+            12,
+            0.68,
+            0.64
+          ],
+          "size": [
+            0.23,
+            0.23,
+            0.43
+          ],
+          "material": {
+            "color": [
+              0.07,
+              0.09,
+              0.09
+            ],
+            "roughness": 0.38,
+            "metallic": 0.45,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "lamp_post8",
+          "shape": "cylinder",
+          "position": [
+            12,
+            1.05,
+            1.65
+          ],
+          "size": [
+            0.1,
+            0.1,
+            2.3
+          ],
+          "material": {
+            "color": [
+              0.075,
+              0.085,
+              0.08
+            ],
+            "roughness": 0.35,
+            "metallic": 0.45,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "lamp8",
+          "shape": "sphere",
+          "position": [
+            12,
+            1.05,
+            2.84
+          ],
+          "size": [
+            0.27,
+            0.27,
+            0.29
+          ],
+          "material": {
+            "color": [
+              1,
+              0.55,
+              0.18
+            ],
+            "roughness": 0.22,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 4
+          }
+        },
+        {
+          "id": "background0",
+          "shape": "box",
+          "position": [
+            -25.0,
+            9,
+            1.9591401976868257
+          ],
+          "size": [
+            3.0375161328340003,
+            4,
+            3.9182803953736514
+          ],
+          "material": {
+            "color": [
+              0.09,
+              0.12,
+              0.13
+            ],
+            "roughness": 0.7,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "distantlight0_0",
+          "shape": "box",
+          "position": [
+            -25.8,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight0_1",
+          "shape": "box",
+          "position": [
+            -25.0,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight0_2",
+          "shape": "box",
+          "position": [
+            -24.2,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "background1",
+          "shape": "box",
+          "position": [
+            -20.2,
+            9,
+            1.4125439775536788
+          ],
+          "size": [
+            3.3348161072232343,
+            4,
+            2.8250879551073576
+          ],
+          "material": {
+            "color": [
+              0.09,
+              0.12,
+              0.13
+            ],
+            "roughness": 0.7,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "distantlight1_0",
+          "shape": "box",
+          "position": [
+            -21.0,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight1_1",
+          "shape": "box",
+          "position": [
+            -20.2,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight1_2",
+          "shape": "box",
+          "position": [
+            -19.4,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "background2",
+          "shape": "box",
+          "position": [
+            -15.4,
+            9,
+            2.1047068212460185
+          ],
+          "size": [
+            4.015049231134367,
+            4,
+            4.209413642492037
+          ],
+          "material": {
+            "color": [
+              0.09,
+              0.12,
+              0.13
+            ],
+            "roughness": 0.7,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "distantlight2_0",
+          "shape": "box",
+          "position": [
+            -16.2,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight2_1",
+          "shape": "box",
+          "position": [
+            -15.399999999999999,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight2_2",
+          "shape": "box",
+          "position": [
+            -14.6,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "background3",
+          "shape": "box",
+          "position": [
+            -10.600000000000001,
+            9,
+            2.338269351557268
+          ],
+          "size": [
+            3.130408248944124,
+            4,
+            4.676538703114536
+          ],
+          "material": {
+            "color": [
+              0.09,
+              0.12,
+              0.13
+            ],
+            "roughness": 0.7,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "distantlight3_0",
+          "shape": "box",
+          "position": [
+            -11.400000000000002,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight3_1",
+          "shape": "box",
+          "position": [
+            -10.600000000000001,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight3_2",
+          "shape": "box",
+          "position": [
+            -9.800000000000002,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "background4",
+          "shape": "box",
+          "position": [
+            -5.800000000000001,
+            9,
+            1.6328827295279056
+          ],
+          "size": [
+            3.0446958291571056,
+            4,
+            3.265765459055811
+          ],
+          "material": {
+            "color": [
+              0.09,
+              0.12,
+              0.13
+            ],
+            "roughness": 0.7,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "distantlight4_0",
+          "shape": "box",
+          "position": [
+            -6.6000000000000005,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight4_1",
+          "shape": "box",
+          "position": [
+            -5.800000000000001,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight4_2",
+          "shape": "box",
+          "position": [
+            -5.0,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "background5",
+          "shape": "box",
+          "position": [
+            -1.0,
+            9,
+            1.327956962205405
+          ],
+          "size": [
+            3.758032932155044,
+            4,
+            2.65591392441081
+          ],
+          "material": {
+            "color": [
+              0.09,
+              0.12,
+              0.13
+            ],
+            "roughness": 0.7,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "distantlight5_0",
+          "shape": "box",
+          "position": [
+            -1.8,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight5_1",
+          "shape": "box",
+          "position": [
+            -1.0,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight5_2",
+          "shape": "box",
+          "position": [
+            -0.19999999999999996,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "background6",
+          "shape": "box",
+          "position": [
+            3.799999999999997,
+            9,
+            1.0398039545257953
+          ],
+          "size": [
+            3.2982564760299726,
+            4,
+            2.0796079090515907
+          ],
+          "material": {
+            "color": [
+              0.09,
+              0.12,
+              0.13
+            ],
+            "roughness": 0.7,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "distantlight6_0",
+          "shape": "box",
+          "position": [
+            2.9999999999999973,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight6_1",
+          "shape": "box",
+          "position": [
+            3.799999999999997,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight6_2",
+          "shape": "box",
+          "position": [
+            4.599999999999998,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "background7",
+          "shape": "box",
+          "position": [
+            8.600000000000001,
+            9,
+            1.974826656669285
+          ],
+          "size": [
+            3.817412220904825,
+            4,
+            3.94965331333857
+          ],
+          "material": {
+            "color": [
+              0.09,
+              0.12,
+              0.13
+            ],
+            "roughness": 0.7,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "distantlight7_0",
+          "shape": "box",
+          "position": [
+            7.800000000000002,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight7_1",
+          "shape": "box",
+          "position": [
+            8.600000000000001,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight7_2",
+          "shape": "box",
+          "position": [
+            9.400000000000002,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "background8",
+          "shape": "box",
+          "position": [
+            13.399999999999999,
+            9,
+            1.330660933061045
+          ],
+          "size": [
+            3.883898525813863,
+            4,
+            2.66132186612209
+          ],
+          "material": {
+            "color": [
+              0.09,
+              0.12,
+              0.13
+            ],
+            "roughness": 0.7,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "distantlight8_0",
+          "shape": "box",
+          "position": [
+            12.599999999999998,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight8_1",
+          "shape": "box",
+          "position": [
+            13.399999999999999,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight8_2",
+          "shape": "box",
+          "position": [
+            14.199999999999998,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "background9",
+          "shape": "box",
+          "position": [
+            18.199999999999996,
+            9,
+            2.21414568501674
+          ],
+          "size": [
+            3.0097481395170913,
+            4,
+            4.42829137003348
+          ],
+          "material": {
+            "color": [
+              0.09,
+              0.12,
+              0.13
+            ],
+            "roughness": 0.7,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "distantlight9_0",
+          "shape": "box",
+          "position": [
+            17.399999999999995,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight9_1",
+          "shape": "box",
+          "position": [
+            18.199999999999996,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight9_2",
+          "shape": "box",
+          "position": [
+            18.999999999999996,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "background10",
+          "shape": "box",
+          "position": [
+            23.0,
+            9,
+            2.208728877749212
+          ],
+          "size": [
+            4.0472090924823405,
+            4,
+            4.417457755498424
+          ],
+          "material": {
+            "color": [
+              0.09,
+              0.12,
+              0.13
+            ],
+            "roughness": 0.7,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          }
+        },
+        {
+          "id": "distantlight10_0",
+          "shape": "box",
+          "position": [
+            22.2,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight10_1",
+          "shape": "box",
+          "position": [
+            23.0,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "distantlight10_2",
+          "shape": "box",
+          "position": [
+            23.8,
+            6.98,
+            0.9
+          ],
+          "size": [
+            0.35,
+            0.07,
+            0.6
+          ],
+          "material": {
+            "color": [
+              1,
+              0.4,
+              0.1
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 1.4
+          }
+        },
+        {
+          "id": "boat_hull",
+          "shape": "box",
+          "position": [
+            -4,
+            -3,
+            0.17
+          ],
+          "size": [
+            3.1,
+            0.95,
+            0.35
+          ],
+          "material": {
+            "color": [
+              0.085,
+              0.19,
+              0.2
+            ],
+            "roughness": 0.3,
+            "metallic": 0.2,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          },
+          "moveTo": [
+            -1.6,
+            -3,
+            0.17
+          ]
+        },
+        {
+          "id": "boat_cabin",
+          "shape": "box",
+          "position": [
+            -4.4,
+            -3,
+            0.59
+          ],
+          "size": [
+            1.25,
+            0.72,
+            0.7
+          ],
+          "material": {
+            "color": [
+              0.54,
+              0.41,
+              0.22
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 0
+          },
+          "moveTo": [
+            -2.0000000000000004,
+            -3,
+            0.59
+          ]
+        },
+        {
+          "id": "boat_glass",
+          "shape": "box",
+          "position": [
+            -4.35,
+            -3.37,
+            0.67
+          ],
+          "size": [
+            0.7,
+            0.06,
+            0.34
+          ],
+          "material": {
+            "color": [
+              1,
+              0.54,
+              0.18
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 2.5
+          },
+          "moveTo": [
+            -1.9499999999999997,
+            -3.37,
+            0.67
+          ]
+        },
+        {
+          "id": "boat_boat_light",
+          "shape": "sphere",
+          "position": [
+            -4.45,
+            -3,
+            1.04
+          ],
+          "size": [
+            0.17,
+            0.17,
+            0.13
+          ],
+          "material": {
+            "color": [
+              1,
+              0.22,
+              0.09
+            ],
+            "roughness": 0.3,
+            "metallic": 0,
+            "bump": 0,
+            "noiseScale": 9,
+            "emission": 5
+          },
+          "moveTo": [
+            -2.0500000000000003,
+            -3,
+            1.04
+          ]
+        }
+      ],
+      "lighting": {
+        "world": [
+          0.085,
+          0.125,
+          0.22
+        ],
+        "worldStrength": 0.6,
+        "sunRotation": [
+          36,
+          -57,
+          -25
+        ],
+        "sunColor": [
+          1,
+          0.53,
+          0.25
+        ],
+        "sunStrength": 2.2,
+        "fog": 0.008,
+        "bloom": true,
+        "points": [
+          {
+            "position": [
+              -12,
+              1,
+              2.8
+            ],
+            "color": [
+              1,
+              0.43,
+              0.13
+            ],
+            "power": 150,
+            "radius": 0.36
+          },
+          {
+            "position": [
+              -6,
+              1,
+              2.8
+            ],
+            "color": [
+              1,
+              0.43,
+              0.13
+            ],
+            "power": 150,
+            "radius": 0.36
+          },
+          {
+            "position": [
+              0,
+              1,
+              2.8
+            ],
+            "color": [
+              1,
+              0.43,
+              0.13
+            ],
+            "power": 150,
+            "radius": 0.36
+          },
+          {
+            "position": [
+              6,
+              1,
+              2.8
+            ],
+            "color": [
+              1,
+              0.43,
+              0.13
+            ],
+            "power": 150,
+            "radius": 0.36
+          },
+          {
+            "position": [
+              12,
+              1,
+              2.8
+            ],
+            "color": [
+              1,
+              0.43,
+              0.13
+            ],
+            "power": 150,
+            "radius": 0.36
+          },
+          {
+            "position": [
+              2.2,
+              3,
+              7
+            ],
+            "color": [
+              1,
+              0.5,
+              0.17
+            ],
+            "power": 260,
+            "radius": 0.5
+          }
+        ]
+      }
+    }
+  ]
+}

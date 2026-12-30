@@ -1,0 +1,15 @@
+{
+  "width": 640,
+  "height": 360,
+  "fps": 12,
+  "frames": 24,
+  "duration": 2.0,
+  "codec": "h264",
+  "audio": false,
+  "bytes": 110602,
+  "preview": false,
+  "engines": [
+    "three"
+  ],
+  "visual_review": "required"
+}

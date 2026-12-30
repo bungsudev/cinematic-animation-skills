@@ -1,0 +1,14 @@
+{
+  "narrative":"Saat hujan reda, Mira membuka pintu perlahan. Ia melepaskan gagang saat cahaya masuk ke lorong.",
+  "fps":24, "frames":120,
+  "entities":{
+    "mira":{"identity":"Mira, sweater hijau, tangan kanan","initial":"menunggu","detail":"Jari melengkung saat menggenggam. Telapak kaki menumpu ketika badan mundur."},
+    "door":{"identity":"Pintu kayu, engsel kiri, gagang kuningan","initial":"tertutup","detail":"Poros engsel tetap, kait masuk sebelum daun berputar, gagang kembali setelah lepas."},
+    "hall":{"identity":"Lorong dengan lantai batu","initial":"redup","detail":"Lebar berkas cahaya dan bayangan kaki mengikuti celah pintu."}
+  },
+  "beats":[
+    {"id":"reach","frames":36,"subjects":["mira","door","hall"],"action":"Tetes terakhir terdengar. Mira meraih lalu menekan gagang.","camera":"Medium samping memperlihatkan badan dan pintu.","changes":{"mira":["menunggu","memegang"],"door":["tertutup","kait bebas"]},"evidence":"Jari menyentuh gagang sebelum gagang bergerak."},
+    {"id":"pull","frames":60,"subjects":["mira","door","hall"],"action":"Mira memindahkan berat badan dan menarik pintu.","camera":"Kamera mundur menjaga kaki dan jalur pintu terlihat.","changes":{"door":["kait bebas","terbuka"],"hall":["redup","terang"]},"evidence":"Tangan ikut gagang. Cahaya melebar tanpa melewati daun pintu."},
+    {"id":"release","frames":24,"subjects":["mira","door","hall"],"action":"Mira melepaskan gagang dan menatap keluar.","camera":"Tahan pada wajah dan sisi daun pintu.","changes":{"mira":["memegang","melepas"]},"evidence":"Gagang kembali, tangan menjauh dan pintu masih terbuka."}
+  ]
+}

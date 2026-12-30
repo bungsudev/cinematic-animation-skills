@@ -1,0 +1,28 @@
+{
+  "name": "cinematic-animation",
+  "version": "0.5.0",
+  "description": "Create 2D and 3D animation from text or media with consistent subjects, natural color, narration sync, SRT captions, motion checks and versioned source.",
+  "keywords": [
+    "animation",
+    "3d",
+    "blender",
+    "remotion",
+    "video",
+    "threejs",
+    "color-grading",
+    "realistic-rendering",
+    "2d",
+    "narrative",
+    "continuity",
+    "subtitles",
+    "camera",
+    "asset-management",
+    "loop"
+  ],
+  "author": {
+    "name": "bungsudev",
+    "url": "https://github.com/bungsudev"
+  },
+  "repository": "https://github.com/bungsudev/cinematic-animation-skills",
+  "homepage": "https://github.com/bungsudev/cinematic-animation-skills"
+}
